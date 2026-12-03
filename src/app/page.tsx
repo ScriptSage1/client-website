@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { products, whatsappLink, byVideoId, editorialImage, leadAlt, type Product } from "@/lib/catalog";
+import { products, whatsappLink, byVideoId } from "@/lib/catalog";
+import { stock, type StockPhoto } from "@/data/stock";
 import { site } from "@/config/site";
 import { jsonLd } from "@/lib/json-ld";
 import { Hero } from "@/components/home/hero";
@@ -11,13 +12,12 @@ import { BootiBorder, LineSprig } from "@/components/brand/ornaments";
 import { WhatsAppIcon, InstagramIcon, YouTubeIcon } from "@/components/icons";
 
 const hello = whatsappLink("Hi Ramanalayas! I'd like to know more about your collection.");
-const ed = (p: Product) => editorialImage(p) ?? p.images[0].src;
 
 /** A photograph tile with its title set inside the frame. */
-function EditTile({ p, title, note, href, className = "", sizes }: { p: Product; title: string; note: string; href: string; className?: string; sizes: string }) {
+function EditTile({ img, title, note, href, className = "", sizes }: { img: StockPhoto; title: string; note: string; href: string; className?: string; sizes: string }) {
   return (
     <Link href={href} className={`group relative block overflow-hidden bg-shell ${className}`}>
-      <Image src={ed(p)} alt={leadAlt(p)} fill sizes={sizes} className="object-cover transition-transform duration-500 ease-[var(--ease-out)] group-hover:scale-[1.03]" />
+      <Image src={img.src} alt={img.alt} fill sizes={sizes} className="object-cover object-[50%_25%] transition-transform duration-500 ease-[var(--ease-out)] group-hover:scale-[1.03]" />
       <span className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-wine-deep/75 to-transparent" aria-hidden />
       <span className="absolute inset-x-5 bottom-5 text-ivory md:inset-x-7 md:bottom-7">
         <span className="block font-display text-[1.9rem] leading-none md:text-[2.6rem]">{title}</span>
@@ -28,7 +28,7 @@ function EditTile({ p, title, note, href, className = "", sizes }: { p: Product;
 }
 
 export default function Home() {
-  const arches: [Product, Product, Product] = [byVideoId("E00RrLid_Z8"), byVideoId("hfVQLtlu7_o"), byVideoId("_04hlVYNWhM")];
+  const arches: [StockPhoto, StockPhoto, StockPhoto] = [stock.heroLeft, stock.heroCentre, stock.heroRight];
   const latest = [...products].sort((a, b) => b.lastSeenDate.localeCompare(a.lastSeenDate)).slice(0, 10);
   const closeups = ["E00RrLid_Z8", "Po_Hs8FCp7o", "ylHFnkhEq64", "uoVull50zSg", "tvmZH0PdDIA", "OS76ZTUT11s", "CYDPxPslTJw"].map(byVideoId);
   const reels = ["7pXuYLck8As", "dBKYhXJp3f8", "gwqpQ15_39I", "YGIDhx2gCyc"].map(byVideoId);
@@ -57,13 +57,13 @@ export default function Home() {
         </div>
         <div className="mt-10 grid gap-3 md:mt-14 md:grid-cols-[1.25fr_1fr] md:grid-rows-2 md:gap-4">
           <Reveal className="md:row-span-2">
-            <EditTile p={byVideoId("YGIDhx2gCyc")} title="Mul chanderi" note="Cotton-lined sets for festivals and haldis" href="/shop?fabric=Mul+chanderi" className="aspect-[4/5] md:aspect-auto md:h-full" sizes="(min-width: 768px) 55vw, 100vw" />
+            <EditTile img={stock.tileFestive} title="Mul chanderi" note="Cotton-lined sets for festivals and haldis" href="/shop?fabric=Mul+chanderi" className="aspect-[4/5] md:aspect-auto md:h-full" sizes="(min-width: 768px) 55vw, 100vw" />
           </Reveal>
           <Reveal delay={0.08}>
-            <EditTile p={byVideoId("-sqyrsa1Rng")} title="Everyday cottons" note="Pure cotton for long days at work and college" href="/shop?occasion=Daily+wear" className="aspect-[4/3] md:aspect-[16/10]" sizes="(min-width: 768px) 44vw, 100vw" />
+            <EditTile img={stock.tileEveryday} title="Everyday cottons" note="Pure cotton for long days at work and college" href="/shop?occasion=Daily+wear" className="aspect-[4/3] md:aspect-[16/10]" sizes="(min-width: 768px) 44vw, 100vw" />
           </Reveal>
           <Reveal delay={0.14}>
-            <EditTile p={byVideoId("84Ykubu_tZ0")} title="Frocks" note="Jamdani, Narayanpet and kalamkari" href="/shop?style=Frock" className="aspect-[4/3] md:aspect-[16/10]" sizes="(min-width: 768px) 44vw, 100vw" />
+            <EditTile img={stock.tileFrocks} title="Frocks" note="Jamdani, Narayanpet and kalamkari" href="/shop?style=Frock" className="aspect-[4/3] md:aspect-[16/10]" sizes="(min-width: 768px) 44vw, 100vw" />
           </Reveal>
         </div>
       </section>
@@ -89,16 +89,16 @@ export default function Home() {
       {/* 3. Daily versus festive */}
       <section className="mt-24 grid md:mt-32 md:grid-cols-2" aria-label="Everyday and festive">
         {[
-          { tone: "bg-sage-soft text-ink", sub: "text-sage-ink", title: "For every day", body: "Breathable pure cotton, Jaipur cotton and mul cotton, in prints and pastels you can wear to work, to college and at home.", href: "/shop?occasion=Daily+wear", cta: "Shop everyday wear", imgs: ["Kdbm7FEvlrM", "or_AfSH90j0"] },
-          { tone: "bg-wine text-ivory", sub: "text-champagne", title: "For the festive days", body: "Mul chanderis with zardozi and sequins, jamdani weaves and organza dupattas, for festivals, haldis and temple visits.", href: "/shop?occasion=Festive+%26+party", cta: "Shop festive wear", imgs: ["6DqsXnd5dDg", "j5eLm0a0Jv8"] },
+          { tone: "bg-sage-soft text-ink", sub: "text-sage-ink", title: "For every day", body: "Breathable pure cotton, Jaipur cotton and mul cotton, in prints and pastels you can wear to work, to college and at home.", href: "/shop?occasion=Daily+wear", cta: "Shop everyday wear", imgs: [stock.daily1, stock.daily2] },
+          { tone: "bg-wine text-ivory", sub: "text-champagne", title: "For the festive days", body: "Mul chanderis with zardozi and sequins, jamdani weaves and organza dupattas, for festivals, haldis and temple visits.", href: "/shop?occasion=Festive+%26+party", cta: "Shop festive wear", imgs: [stock.festive1, stock.festive2] },
         ].map((b) => (
           <div key={b.title} className={`relative overflow-hidden px-[clamp(1rem,4vw,3rem)] py-14 md:py-20 ${b.tone}`}>
             <div className="relative mx-auto grid max-w-xl grid-cols-[1.15fr_1fr] items-end gap-3">
               <div className="relative aspect-[4/5] overflow-hidden">
-                <Image src={ed(byVideoId(b.imgs[0]))} alt={leadAlt(byVideoId(b.imgs[0]))} fill sizes="(min-width: 768px) 25vw, 52vw" className="object-cover" />
+                <Image src={b.imgs[0].src} alt={b.imgs[0].alt} fill sizes="(min-width: 768px) 25vw, 52vw" className="object-cover object-[50%_25%]" />
               </div>
               <div className="arch relative mb-10 aspect-[3/4] overflow-hidden">
-                <Image src={ed(byVideoId(b.imgs[1]))} alt={leadAlt(byVideoId(b.imgs[1]))} fill sizes="(min-width: 768px) 20vw, 44vw" className="object-cover" />
+                <Image src={b.imgs[1].src} alt={b.imgs[1].alt} fill sizes="(min-width: 768px) 20vw, 44vw" className="object-cover object-[50%_25%]" />
               </div>
             </div>
             <div className="mx-auto mt-10 max-w-xl">
@@ -130,10 +130,10 @@ export default function Home() {
         <div className="mt-14 grid gap-12 md:grid-cols-[1fr_1.1fr] md:gap-20">
           <Reveal className="relative">
             <div className="arch relative aspect-[3/4] w-[80%] overflow-hidden bg-petal">
-              <Image src="/images/store/store-tables.webp" alt="Folded cotton and chanderi sets with Ramanalayas swing tags on a display table in the store" fill sizes="(min-width: 768px) 36vw, 80vw" className="object-cover" />
+              <Image src={stock.storyRack.src} alt={stock.storyRack.alt} fill sizes="(min-width: 768px) 36vw, 80vw" className="object-cover" />
             </div>
             <div className="absolute -bottom-8 right-0 w-[56%] overflow-hidden border-[6px] border-ivory">
-              <Image src="/images/store/store-shelves.webp" alt="Shelves of folded dress sets in many colours at the Ramanalayas store" width={1080} height={432} sizes="(min-width: 768px) 22vw, 56vw" className="h-auto w-full" />
+              <Image src={stock.storyBlouses.src} alt={stock.storyBlouses.alt} width={1200} height={800} sizes="(min-width: 768px) 22vw, 56vw" className="h-auto w-full" />
             </div>
           </Reveal>
           <Reveal delay={0.08} className="md:pt-10">

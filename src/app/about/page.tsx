@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { products, editorialImage, leadAlt } from "@/lib/catalog";
+import { stock } from "@/data/stock";
 import { site } from "@/config/site";
 import { Blossom, LineSprig, BootiBorder } from "@/components/brand/ornaments";
 import { Reveal } from "@/components/motion/reveal";
@@ -19,7 +19,6 @@ export const metadata: Metadata = {
  * (store announcements, March 2026) and TN5ts8KBCqA (international shipping, Oct 2026).
  */
 export default function AboutPage() {
-  const portrait = products.find((p) => p.video.id === "E00RrLid_Z8")!;
   return (
     <div>
       <section className="container-page relative overflow-hidden pb-10 pt-10 md:pb-16 md:pt-16">
@@ -34,7 +33,7 @@ export default function AboutPage() {
       <section className="container-page grid gap-12 md:grid-cols-[1fr_1.1fr] md:gap-20">
         <Reveal>
           <div className="arch relative aspect-[3/4] w-full max-w-md bg-petal">
-            <Image src={editorialImage(portrait) ?? portrait.images[0].src} alt={leadAlt(portrait)} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover object-top" />
+            <Image src={stock.aboutPortrait.src} alt={stock.aboutPortrait.alt} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover object-[50%_30%]" />
           </div>
         </Reveal>
 

@@ -7,7 +7,8 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { Dialog } from "radix-ui";
 import { Search, X, SlidersHorizontal } from "lucide-react";
-import { products, styles, occasions, fabrics, displayPrice, byVideoId, editorialImage, leadAlt, type Product } from "@/lib/catalog";
+import { products, styles, occasions, fabrics, displayPrice, type Product } from "@/lib/catalog";
+import { stock, type StockPhoto } from "@/data/stock";
 import { ProductCard } from "@/components/product/product-card";
 
 type Sort = "new" | "price-asc" | "price-desc";
@@ -17,9 +18,9 @@ const easeOut = [0.23, 1, 0.32, 1] as const;
 
 /** Editorial interludes woven into the unfiltered grid. Copy restates what the owner says in the videos. */
 const features = [
-  { at: 6, video: "6DqsXnd5dDg", title: "Mul chanderi, lined in cotton", body: "Party sets with zardozi and knot work, light enough to wear all evening.", href: "/shop?fabric=Mul+chanderi", cta: "See the mul chanderis" },
-  { at: 18, video: "7pXuYLck8As", title: "Frocks with a traditional border", body: "Narayanpet and jamdani weaves with deep gathers and full lining.", href: "/shop?style=Frock", cta: "See the frocks" },
-  { at: 32, video: "tvmZH0PdDIA", title: "Mul cotton for long, warm days", body: "Breathable, lined, and embroidered in soft pastel shades.", href: "/shop?fabric=Mul+cotton", cta: "See the mul cottons" },
+  { at: 6, img: stock.featureChanderi, title: "Mul chanderi, lined in cotton", body: "Party sets with zardozi and knot work, light enough to wear all evening.", href: "/shop?fabric=Mul+chanderi", cta: "See the mul chanderis" },
+  { at: 18, img: stock.featureFrocks, title: "Frocks with a traditional border", body: "Narayanpet and jamdani weaves with deep gathers and full lining.", href: "/shop?style=Frock", cta: "See the frocks" },
+  { at: 32, img: stock.featureMulCotton, title: "Mul cotton for long, warm days", body: "Breathable, lined, and embroidered in soft pastel shades.", href: "/shop?fabric=Mul+cotton", cta: "See the mul cottons" },
 ];
 
 function matches(p: Product, q: string) {
@@ -212,12 +213,11 @@ export function ShopView({ search }: { search: string }) {
   );
 }
 
-function FeatureTile({ video, title, body, href, cta }: { video: string; title: string; body: string; href: string; cta: string }) {
-  const p = byVideoId(video);
+function FeatureTile({ img, title, body, href, cta }: { img: StockPhoto; title: string; body: string; href: string; cta: string }) {
   return (
     <motion.li layout initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="col-span-2 grid gap-5 bg-petal/70 md:grid-cols-[1fr_1fr] md:items-center md:gap-0">
       <div className="relative aspect-[4/5] overflow-hidden md:aspect-auto md:h-full md:min-h-[26rem]">
-        <Image src={editorialImage(p) ?? p.images[0].src} alt={leadAlt(p)} fill sizes="(min-width: 768px) 32vw, 96vw" className="object-cover" />
+        <Image src={img.src} alt={img.alt} fill sizes="(min-width: 768px) 32vw, 96vw" className="object-cover object-[50%_25%]" />
       </div>
       <div className="px-5 pb-8 md:px-10 md:py-10">
         <h3 className="font-display text-[2rem] leading-[1.02] text-ink md:text-[2.6rem]">{title}</h3>

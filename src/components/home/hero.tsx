@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { editorialImage, leadAlt, type Product } from "@/lib/catalog";
+import type { StockPhoto } from "@/data/stock";
 import { LineSprig } from "@/components/brand/ornaments";
 
 /**
@@ -8,7 +8,7 @@ import { LineSprig } from "@/components/brand/ornaments";
  * arch raised. Hairline champagne sprigs frame it. CSS-only entrance (.rise / .unveil in
  * globals.css): it starts at first paint and never waits for JavaScript.
  */
-export function Hero({ arches }: { arches: [Product, Product, Product] }) {
+export function Hero({ arches }: { arches: [StockPhoto, StockPhoto, StockPhoto] }) {
   const d = (s: number) => ({ ["--d" as string]: `${s}s` });
   return (
     <section className="relative isolate overflow-hidden bg-wine-deep text-ivory">
@@ -36,23 +36,21 @@ export function Hero({ arches }: { arches: [Product, Product, Product] }) {
         <div className="relative mt-auto w-[142%] max-w-[60rem] pt-8 sm:w-full md:pt-10">
           <div className="grid grid-cols-[1fr_1.5fr_1fr] items-end gap-2.5 sm:grid-cols-[1fr_1.32fr_1fr] sm:gap-4 md:gap-6">
             {arches.map((p, i) => (
-              <Link
-                key={p.id}
-                href={`/shop/${p.slug}`}
-                className={`group arch relative block overflow-hidden bg-wine ${i === 1 ? "aspect-[3/4] sm:aspect-[3/3.6]" : "aspect-[3/3.6] sm:aspect-[3/3]"}`}
-                aria-label={p.name}
+              <div
+                key={p.src}
+                className={`arch relative overflow-hidden bg-wine ${i === 1 ? "aspect-[3/4] sm:aspect-[3/3.6]" : "aspect-[3/3.6] sm:aspect-[3/3]"}`}
               >
                 <Image
-                  src={editorialImage(p) ?? p.images[0].src}
-                  alt={leadAlt(p)}
+                  src={p.src}
+                  alt={p.alt}
                   fill
                   preload={i === 1}
                   fetchPriority={i === 1 ? "high" : "auto"}
                   sizes="(min-width: 1024px) 30vw, (min-width: 640px) 32vw, 44vw"
-                  className="settle object-cover transition-transform duration-500 ease-[var(--ease-out)] group-hover:scale-[1.03]"
+                  className="settle object-cover object-[50%_22%]"
                 />
                 <span style={d(0.08 + i * 0.08)} className="unveil absolute inset-0 bg-wine-deep" aria-hidden />
-              </Link>
+              </div>
             ))}
           </div>
         </div>

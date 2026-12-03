@@ -47,9 +47,10 @@ export function Footer() {
       {/* Decorative watermark of the name, drawn as generated content so it is not read or checked as text. */}
       <div aria-hidden className="container-page select-none text-center font-display text-[17vw] leading-[0.78] tracking-[-0.035em] text-ivory/[0.07] before:content-['Ramanalayas'] lg:text-[13.5rem]" />
       <div className="border-t border-ivory/10">
-        <div className="container-page flex flex-col gap-2 py-6 text-[0.8rem] text-ivory/60 sm:flex-row sm:items-center sm:justify-between">
+        <div className="container-page flex flex-col gap-2 py-6 text-[0.8rem] text-ivory/60 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
           <p>© {new Date().getFullYear()} Ramanalayas, Nellore</p>
           <p>Prices shown are from our videos. Message us for today&apos;s price, sizes and availability.</p>
+          <p>Product photos are our own pieces. Lifestyle and collection photos are from Unsplash and show other garments.</p>
         </div>
       </div>
     </footer>
