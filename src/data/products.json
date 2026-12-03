@@ -1,0 +1,4203 @@
+{
+ "_generated": "by research/tools/build_catalog.py — edit research/tools/products_source.json instead",
+ "products": [
+  {
+   "id": "product-001",
+   "slug": "chocolate-printed-cotton-set-with-contrast-dupatta",
+   "name": "Chocolate printed cotton set with contrast dupatta",
+   "summary": "A straight-cut kurta in a trending chocolate shade, printed in orange and white and lifted with hand and sequin work.",
+   "style": "3-piece set",
+   "occasions": [
+    "Daily wear"
+   ],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Chocolate brown"
+   ],
+   "sizes": "M to 3XL (title: 38–46)",
+   "details": [
+    "Straight-cut kurta",
+    "Orange-and-white prints with hand work and sequin work",
+    "Fully printed contrast dupatta",
+    "Same-colour bottoms with pocket"
+   ],
+   "price": 1599,
+   "currency": "INR",
+   "priceConfidence": "estimate",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-11-30",
+   "featured": false,
+   "priceSources": [],
+   "images": [
+    {
+     "src": "/images/products/product-001-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Chocolate printed cotton set with contrast dupatta, worn full length",
+     "frame": {
+      "videoId": "4NM3mXgj0sU",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-001-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Chocolate printed cotton set with contrast dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "4NM3mXgj0sU",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-001-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Chocolate printed cotton set with contrast dupatta, another view from the video",
+     "frame": {
+      "videoId": "4NM3mXgj0sU",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "4NM3mXgj0sU",
+    "url": "https://www.youtube.com/watch?v=4NM3mXgj0sU",
+    "title": "Premium cotton set 38-46 size available @Ramanalayas #trending#ytshorts",
+    "uploadDate": "2026-11-30"
+   }
+  },
+  {
+   "id": "product-002",
+   "slug": "lavender-mul-chanderi-set-with-block-printed-dupatta",
+   "name": "Lavender mul chanderi set with block-printed dupatta",
+   "summary": "Lavender mul chanderi with cotton lining, a fully embroidered yoke with white moti work, and a chanderi silk dupatta hand-block printed in white.",
+   "style": "3-piece set",
+   "occasions": [
+    "Daily wear"
+   ],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Lavender"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Straight-cut kurta with cotton lining",
+    "Yoke fully embroidered, with contrast white moti work",
+    "Mul chanderi bottom in the same colour",
+    "Chanderi silk dupatta with white hand-block prints and a self-fabric border"
+   ],
+   "price": 1750,
+   "currency": "INR",
+   "priceConfidence": "estimate",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-11-28",
+   "featured": false,
+   "priceSources": [],
+   "images": [
+    {
+     "src": "/images/products/product-002-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lavender mul chanderi set with block-printed dupatta, worn full length",
+     "frame": {
+      "videoId": "Po_Hs8FCp7o",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-002-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lavender mul chanderi set with block-printed dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "Po_Hs8FCp7o",
+      "timestamp": 21.2
+     }
+    },
+    {
+     "src": "/images/products/product-002-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lavender mul chanderi set with block-printed dupatta, another view from the video",
+     "frame": {
+      "videoId": "Po_Hs8FCp7o",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "Po_Hs8FCp7o",
+    "url": "https://www.youtube.com/watch?v=Po_Hs8FCp7o",
+    "title": "Mulchanderi set @Ramanalayas #trending#viral",
+    "uploadDate": "2026-11-28"
+   }
+  },
+  {
+   "id": "product-003",
+   "slug": "light-blue-mul-chanderi-a-line-set",
+   "name": "Light blue mul chanderi A-line set",
+   "summary": "A budget mul chanderi set in light blue with embroidery on the kurta and dupatta, cotton-lined for everyday comfort.",
+   "style": "3-piece set",
+   "occasions": [
+    "Office wear",
+    "Daily wear"
+   ],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Light blue"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "A-line kurta with pocket and cotton lining",
+    "Embroidery on kurta and dupatta",
+    "Dupatta with scalloped border and contrast embroidered flowers",
+    "Suggested for office wear and college"
+   ],
+   "price": 1650,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-11-24",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "X-UJnnNpcMw",
+     "videoUrl": "https://www.youtube.com/watch?v=X-UJnnNpcMw",
+     "uploadDate": "2026-11-24",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-003-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Light blue mul chanderi A-line set, worn full length",
+     "frame": {
+      "videoId": "X-UJnnNpcMw",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-003-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Light blue mul chanderi A-line set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "X-UJnnNpcMw",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-003-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Light blue mul chanderi A-line set, another view from the video",
+     "frame": {
+      "videoId": "X-UJnnNpcMw",
+      "timestamp": 24.2
+     }
+    }
+   ],
+   "video": {
+    "id": "X-UJnnNpcMw",
+    "url": "https://www.youtube.com/watch?v=X-UJnnNpcMw",
+    "title": "Mulchanderi set 1650/- freeshipping @Ramanalayas #trending #fashion",
+    "uploadDate": "2026-11-24"
+   }
+  },
+  {
+   "id": "product-004",
+   "slug": "light-brown-jaipur-cotton-embroidered-set",
+   "name": "Light brown Jaipur cotton embroidered set",
+   "summary": "A daily-wear three-piece in pure Jaipur cotton, with a collared V-neck and embroidery down the front and sleeves.",
+   "style": "3-piece set",
+   "occasions": [
+    "Office wear",
+    "Daily wear"
+   ],
+   "fabric": "Jaipur cotton",
+   "colours": [
+    "Light brown"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "Side-cut kurta with collar and V-neck",
+    "Embroidery on the front and sleeves",
+    "Comfortable bottoms",
+    "Printed mul cotton dupatta",
+    "Described as ideal for working women"
+   ],
+   "price": 1499,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-11-22",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "Kdbm7FEvlrM",
+     "videoUrl": "https://www.youtube.com/watch?v=Kdbm7FEvlrM",
+     "uploadDate": "2026-11-22",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1499,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-004-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Light brown Jaipur cotton embroidered set, worn full length",
+     "frame": {
+      "videoId": "Kdbm7FEvlrM",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-004-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Light brown Jaipur cotton embroidered set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "Kdbm7FEvlrM",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-004-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Light brown Jaipur cotton embroidered set, another view from the video",
+     "frame": {
+      "videoId": "Kdbm7FEvlrM",
+      "timestamp": 24.2
+     }
+    }
+   ],
+   "video": {
+    "id": "Kdbm7FEvlrM",
+    "url": "https://www.youtube.com/watch?v=Kdbm7FEvlrM",
+    "title": "Cotton set 1499/- freeshipping #trending#ramanalayas",
+    "uploadDate": "2026-11-22"
+   }
+  },
+  {
+   "id": "product-005",
+   "slug": "teal-ajrakh-cotton-set-with-kota-dupatta",
+   "name": "Teal ajrakh cotton set with kota dupatta",
+   "summary": "Small ajrakh prints on pure premium cotton, a straight palazzo, and a very long printed kota dupatta you can pair with other sets.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Teal blue"
+   ],
+   "sizes": "L to 3XL",
+   "details": [
+    "Kurta with small prints and pockets on both sides",
+    "Straight-cut palazzo with ajrakh print",
+    "Long printed kota dupatta"
+   ],
+   "price": 1590,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-11-21",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "iBAm51QmVG4",
+     "videoUrl": "https://www.youtube.com/watch?v=iBAm51QmVG4",
+     "uploadDate": "2026-11-21",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1590,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-005-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal ajrakh cotton set with kota dupatta, worn full length",
+     "frame": {
+      "videoId": "iBAm51QmVG4",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-005-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal ajrakh cotton set with kota dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "iBAm51QmVG4",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-005-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal ajrakh cotton set with kota dupatta, another view from the video",
+     "frame": {
+      "videoId": "iBAm51QmVG4",
+      "timestamp": 21.2
+     }
+    }
+   ],
+   "video": {
+    "id": "iBAm51QmVG4",
+    "url": "https://www.youtube.com/watch?v=iBAm51QmVG4",
+    "title": "Cotton set 1590 /- free shipping #trending#viral#ramanalayas",
+    "uploadDate": "2026-11-21"
+   }
+  },
+  {
+   "id": "product-006",
+   "slug": "grey-coral-silk-set-with-peacock-zardozi",
+   "name": "Grey coral silk set with peacock zardozi",
+   "summary": "Coral silk, a newer fabric alongside mul chanderi: a grey A-line kurta with a peacock in zardozi and sequins, and a grand shawl-type dupatta.",
+   "style": "3-piece set",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Coral silk",
+   "colours": [
+    "Grey"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "A-line kurta with side slits and cotton inner lining",
+    "Pockets on both sides with fine embroidery",
+    "Peacock zardozi and sequin work on the yoke; borders on the sleeves",
+    "Mul chanderi bottom",
+    "Long shawl-type dupatta with embroidered scalloped border and sequins"
+   ],
+   "price": 1990,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": "This piece was listed with ₹100 shipping, so it may not ship free.",
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-10-07",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "E00RrLid_Z8",
+     "videoUrl": "https://www.youtube.com/watch?v=E00RrLid_Z8",
+     "uploadDate": "2026-10-07",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1990,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-006-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Grey coral silk set with peacock zardozi, worn full length",
+     "frame": {
+      "videoId": "E00RrLid_Z8",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-006-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Grey coral silk set with peacock zardozi, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "E00RrLid_Z8",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-006-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Grey coral silk set with peacock zardozi, another view from the video",
+     "frame": {
+      "videoId": "E00RrLid_Z8",
+      "timestamp": 45.2
+     }
+    }
+   ],
+   "video": {
+    "id": "E00RrLid_Z8",
+    "url": "https://www.youtube.com/watch?v=E00RrLid_Z8",
+    "title": "Coral silk set 1990+ 100shipping @Ramanalayas",
+    "uploadDate": "2026-10-07"
+   }
+  },
+  {
+   "id": "product-007",
+   "slug": "olive-paisley-cotton-co-ord-set",
+   "name": "Olive paisley cotton co-ord set",
+   "summary": "A trending co-ord in pure cotton: a three-quarter-length kurta and palazzo in one paisley print, for daily wear, nightwear or outings.",
+   "style": "Co-ord set",
+   "occasions": [
+    "Daily wear",
+    "Casual & outings"
+   ],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Olive green"
+   ],
+   "sizes": "Up to XXL",
+   "details": [
+    "Short kurta, about three-quarter length",
+    "Palazzo in the same print",
+    "Chinese collar",
+    "Sleeves finished with a small frill"
+   ],
+   "price": 1099,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-10-07",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "UU2bDbViJ4k",
+     "videoUrl": "https://www.youtube.com/watch?v=UU2bDbViJ4k",
+     "uploadDate": "2026-10-07",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1099,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-007-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Olive paisley cotton co-ord set, worn full length",
+     "frame": {
+      "videoId": "UU2bDbViJ4k",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-007-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Olive paisley cotton co-ord set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "UU2bDbViJ4k",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-007-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Olive paisley cotton co-ord set, another view from the video",
+     "frame": {
+      "videoId": "UU2bDbViJ4k",
+      "timestamp": 21.2
+     }
+    }
+   ],
+   "video": {
+    "id": "UU2bDbViJ4k",
+    "url": "https://www.youtube.com/watch?v=UU2bDbViJ4k",
+    "title": "Cotton coord set 1099/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-10-07"
+   }
+  },
+  {
+   "id": "product-008",
+   "slug": "cream-floral-cotton-anarkali-with-kota-dupatta",
+   "name": "Cream floral cotton anarkali with kota dupatta",
+   "summary": "Angrakha-style panel anarkalis in pure cotton, tied at the side, with a floral printed kota dupatta as the highlight.",
+   "style": "Anarkali",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Cream with large florals",
+    "Cream with small florals"
+   ],
+   "sizes": "Up to XXL",
+   "details": [
+    "Angrakha pattern with side tie",
+    "Panel-cut anarkali",
+    "Pure cotton kota dupatta with floral print",
+    "Second option with small all-over prints"
+   ],
+   "price": 1750,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-10-05",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "efDHRI6XLCI",
+     "videoUrl": "https://www.youtube.com/watch?v=efDHRI6XLCI",
+     "uploadDate": "2026-10-05",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1750,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-008-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream floral cotton anarkali with kota dupatta, worn full length",
+     "frame": {
+      "videoId": "efDHRI6XLCI",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-008-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream floral cotton anarkali with kota dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "efDHRI6XLCI",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-008-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream floral cotton anarkali with kota dupatta, another view from the video",
+     "frame": {
+      "videoId": "efDHRI6XLCI",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "efDHRI6XLCI",
+    "url": "https://www.youtube.com/watch?v=efDHRI6XLCI",
+    "title": "Cotton anarkalis 1750/- freeshipping @ramanalayas #trending#fashion",
+    "uploadDate": "2026-10-05"
+   }
+  },
+  {
+   "id": "product-009",
+   "slug": "rust-dabu-cotton-set-with-kalamkari-dupatta",
+   "name": "Rust dabu cotton set with kalamkari dupatta",
+   "summary": "Thick dabu cotton with a kalamkari appliqué yoke and real mirrors, finished with a long printed kalamkari dupatta.",
+   "style": "3-piece set",
+   "occasions": [
+    "Office wear",
+    "Daily wear"
+   ],
+   "fabric": "Dabu cotton",
+   "colours": [
+    "Dark rust"
+   ],
+   "sizes": null,
+   "details": [
+    "Side-cut top; top and bottom in the same colour",
+    "Kalamkari appliqué and real mirror work on the yoke",
+    "Printed kalamkari dupatta with tassels",
+    "Suggested for offices and daily wear"
+   ],
+   "price": 1550,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-10-05",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "mu-vLWVgjfE",
+     "videoUrl": "https://www.youtube.com/watch?v=mu-vLWVgjfE",
+     "uploadDate": "2026-10-05",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1550,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-009-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Rust dabu cotton set with kalamkari dupatta, worn full length",
+     "frame": {
+      "videoId": "mu-vLWVgjfE",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-009-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Rust dabu cotton set with kalamkari dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "mu-vLWVgjfE",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-009-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Rust dabu cotton set with kalamkari dupatta, another view from the video",
+     "frame": {
+      "videoId": "mu-vLWVgjfE",
+      "timestamp": 30.2
+     }
+    }
+   ],
+   "video": {
+    "id": "mu-vLWVgjfE",
+    "url": "https://www.youtube.com/watch?v=mu-vLWVgjfE",
+    "title": "Dabu cotton 3 pc set 1550/- freeshipping @ramanalayas #trending#viral",
+    "uploadDate": "2026-10-05"
+   }
+  },
+  {
+   "id": "product-010",
+   "slug": "teal-jamdani-set",
+   "name": "Teal jamdani set",
+   "summary": "Jamdani sets where kurta and dupatta share the same weave, in one colour from top to bottom.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Jamdani",
+   "colours": [
+    "Teal green",
+    "Jamun",
+    "Pista green"
+   ],
+   "sizes": null,
+   "details": [
+    "Side-cut kurta with polyester inner lining",
+    "Full jamdani weaving on the top and daman",
+    "Long jamdani dupatta in matching weave",
+    "Bottom in the same colour"
+   ],
+   "price": 1599,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-10-03",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "eFVdfW2j56w",
+     "videoUrl": "https://www.youtube.com/watch?v=eFVdfW2j56w",
+     "uploadDate": "2026-10-03",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "eFVdfW2j56w",
+     "videoUrl": "https://www.youtube.com/watch?v=eFVdfW2j56w&t=49s",
+     "uploadDate": "2026-10-03",
+     "timestamp": 49,
+     "kind": "speech",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-010-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal jamdani set, worn full length",
+     "frame": {
+      "videoId": "eFVdfW2j56w",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-010-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal jamdani set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "eFVdfW2j56w",
+      "timestamp": 21.2
+     }
+    },
+    {
+     "src": "/images/products/product-010-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal jamdani set, another view from the video",
+     "frame": {
+      "videoId": "eFVdfW2j56w",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "eFVdfW2j56w",
+    "url": "https://www.youtube.com/watch?v=eFVdfW2j56w",
+    "title": "Jamdani sets only 1599 freeshipping @Ramanalayas #trending#viral",
+    "uploadDate": "2026-10-03"
+   }
+  },
+  {
+   "id": "product-011",
+   "slug": "blue-mul-chanderi-set-with-pink-embroidery",
+   "name": "Blue mul chanderi set with pink embroidery",
+   "summary": "A blue mul chanderi set, a colour that comes rarely, with pink-and-orange thread embroidery and pink beads on the yoke.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Blue"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "A-line top with long polyester lining",
+    "Pink and orange thread embroidery with pink beads on the yoke",
+    "Small frill with lace",
+    "Pure mul chanderi dupatta and bottom"
+   ],
+   "price": 1699,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-29",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "RoYaODUGweg",
+     "videoUrl": "https://www.youtube.com/watch?v=RoYaODUGweg",
+     "uploadDate": "2026-09-29",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1699,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-011-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Blue mul chanderi set with pink embroidery, worn full length",
+     "frame": {
+      "videoId": "RoYaODUGweg",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-011-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Blue mul chanderi set with pink embroidery, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "RoYaODUGweg",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-011-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Blue mul chanderi set with pink embroidery, another view from the video",
+     "frame": {
+      "videoId": "RoYaODUGweg",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "RoYaODUGweg",
+    "url": "https://www.youtube.com/watch?v=RoYaODUGweg",
+    "title": "Mulchanderi set 1699/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-09-29"
+   }
+  },
+  {
+   "id": "product-012",
+   "slug": "peach-mul-cotton-set-with-shawl-dupatta",
+   "name": "Peach mul cotton set with shawl dupatta",
+   "summary": "Peach mul cotton with thread embroidery on the yoke and daman, full-length lining, and an embroidered shawl-type dupatta.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mul cotton",
+   "colours": [
+    "Peach"
+   ],
+   "sizes": "Up to XXL",
+   "details": [
+    "A-line kurta, yoke fully embroidered",
+    "Small front frill; embroidered flowers on the daman",
+    "Long sleeves",
+    "Full-length mul cotton lining",
+    "Shawl-type dupatta with embroidered flowers and scalloped border"
+   ],
+   "price": 1850,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-29",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "tvmZH0PdDIA",
+     "videoUrl": "https://www.youtube.com/watch?v=tvmZH0PdDIA",
+     "uploadDate": "2026-09-29",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1850,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-012-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Peach mul cotton set with shawl dupatta, worn full length",
+     "frame": {
+      "videoId": "tvmZH0PdDIA",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-012-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Peach mul cotton set with shawl dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "tvmZH0PdDIA",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-012-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Peach mul cotton set with shawl dupatta, another view from the video",
+     "frame": {
+      "videoId": "tvmZH0PdDIA",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "tvmZH0PdDIA",
+    "url": "https://www.youtube.com/watch?v=tvmZH0PdDIA",
+    "title": "Mulcotton 3pc set 1850/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-09-29"
+   }
+  },
+  {
+   "id": "product-013",
+   "slug": "lime-floral-cotton-set-with-mirror-yoke",
+   "name": "Lime floral cotton set with mirror yoke",
+   "summary": "A daily-wear pure cotton three-piece, all-over floral, with a real-mirror and bead-work yoke.",
+   "style": "3-piece set",
+   "occasions": [
+    "Daily wear"
+   ],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Green"
+   ],
+   "sizes": null,
+   "details": [
+    "Straight-cut kurta, fully floral",
+    "Real mirror and bead work on the yoke; hand stitch on the sleeves",
+    "Green bottom with small prints",
+    "Long dupatta in the bottom's print, with border"
+   ],
+   "price": 1390,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-27",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "52jLswFG8zY",
+     "videoUrl": "https://www.youtube.com/watch?v=52jLswFG8zY",
+     "uploadDate": "2026-09-27",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1390,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "52jLswFG8zY",
+     "videoUrl": "https://www.youtube.com/watch?v=52jLswFG8zY&t=2s",
+     "uploadDate": "2026-09-27",
+     "timestamp": 2,
+     "kind": "speech",
+     "amount": 1390,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-013-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lime floral cotton set with mirror yoke, worn full length",
+     "frame": {
+      "videoId": "52jLswFG8zY",
+      "timestamp": 9.2
+     }
+    },
+    {
+     "src": "/images/products/product-013-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lime floral cotton set with mirror yoke, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "52jLswFG8zY",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-013-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lime floral cotton set with mirror yoke, another view from the video",
+     "frame": {
+      "videoId": "52jLswFG8zY",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "52jLswFG8zY",
+    "url": "https://www.youtube.com/watch?v=52jLswFG8zY",
+    "title": "Cotton 3pc set 1390/-freeshipping #trending#ytshorts",
+    "uploadDate": "2026-09-27"
+   }
+  },
+  {
+   "id": "product-014",
+   "slug": "purple-hakoba-frock",
+   "name": "Purple hakoba frock",
+   "summary": "A two-tier hakoba frock with generous gathers and small colourful embroidered flowers.",
+   "style": "Frock",
+   "occasions": [],
+   "fabric": "Hakoba",
+   "colours": [
+    "Purple",
+    "Black",
+    "Maroon"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "Two-step layered frock with gathers",
+    "Long-length lining front and back",
+    "Hakoba fabric with small colourful flower embroidery"
+   ],
+   "price": 1599,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-25",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "bbeDlOFcN4o",
+     "videoUrl": "https://www.youtube.com/watch?v=bbeDlOFcN4o",
+     "uploadDate": "2026-09-25",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "bbeDlOFcN4o",
+     "videoUrl": "https://www.youtube.com/watch?v=bbeDlOFcN4o&t=42s",
+     "uploadDate": "2026-09-25",
+     "timestamp": 42,
+     "kind": "speech",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-014-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Purple hakoba frock, worn full length",
+     "frame": {
+      "videoId": "bbeDlOFcN4o",
+      "timestamp": 9.2
+     }
+    },
+    {
+     "src": "/images/products/product-014-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Purple hakoba frock, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "bbeDlOFcN4o",
+      "timestamp": 21.2
+     }
+    },
+    {
+     "src": "/images/products/product-014-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Purple hakoba frock, another view from the video",
+     "frame": {
+      "videoId": "bbeDlOFcN4o",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "bbeDlOFcN4o",
+    "url": "https://www.youtube.com/watch?v=bbeDlOFcN4o",
+    "title": "Hakoba frocks 1599/- @free shipping #ramanalayas",
+    "uploadDate": "2026-09-25"
+   }
+  },
+  {
+   "id": "product-015",
+   "slug": "cream-and-rust-muslin-jamdani-suit",
+   "name": "Cream and rust muslin jamdani suit",
+   "summary": "Muslin jamdani in cream with rust weaving on the yoke and daman, and a rust dupatta woven with birds.",
+   "style": "3-piece set",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Jamdani",
+   "colours": [
+    "Cream with rust"
+   ],
+   "sizes": "Up to 3XL",
+   "details": [
+    "Side-cut top with full-length cotton lining",
+    "Contrast rust jamdani weaving on daman and yoke",
+    "Contrast bottom",
+    "Long rust dupatta with woven birds and borders",
+    "Suggested for temples and occasions"
+   ],
+   "price": 1699,
+   "currency": "INR",
+   "priceConfidence": "estimate",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-25",
+   "featured": false,
+   "priceSources": [],
+   "images": [
+    {
+     "src": "/images/products/product-015-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream and rust muslin jamdani suit, worn full length",
+     "frame": {
+      "videoId": "j5eLm0a0Jv8",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-015-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream and rust muslin jamdani suit, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "j5eLm0a0Jv8",
+      "timestamp": 21.2
+     }
+    },
+    {
+     "src": "/images/products/product-015-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream and rust muslin jamdani suit, another view from the video",
+     "frame": {
+      "videoId": "j5eLm0a0Jv8",
+      "timestamp": 30.2
+     }
+    }
+   ],
+   "video": {
+    "id": "j5eLm0a0Jv8",
+    "url": "https://www.youtube.com/watch?v=j5eLm0a0Jv8",
+    "title": "Jamdani set @Ramanalayas",
+    "uploadDate": "2026-09-25"
+   }
+  },
+  {
+   "id": "product-016",
+   "slug": "cream-khadi-cotton-set-with-cross-stitch-rose",
+   "name": "Cream khadi cotton set with cross-stitch rose",
+   "summary": "Pure khadi cotton with a large cross-stitch rose, a currently trending technique, and matching lace.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Khadi cotton",
+   "colours": [
+    "Cream with orange rose",
+    "Cream with pink rose"
+   ],
+   "sizes": "M, L, XL",
+   "details": [
+    "Side-cut top and bottom",
+    "Cross-stitch rose design with same-colour lace",
+    "Two options: orange roses or pink roses"
+   ],
+   "price": 1599,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-23",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "uoVull50zSg",
+     "videoUrl": "https://www.youtube.com/watch?v=uoVull50zSg",
+     "uploadDate": "2026-09-23",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "uoVull50zSg",
+     "videoUrl": "https://www.youtube.com/watch?v=uoVull50zSg&t=51s",
+     "uploadDate": "2026-09-23",
+     "timestamp": 51,
+     "kind": "speech",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-016-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream khadi cotton set with cross-stitch rose, worn full length",
+     "frame": {
+      "videoId": "uoVull50zSg",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-016-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream khadi cotton set with cross-stitch rose, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "uoVull50zSg",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-016-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Cream khadi cotton set with cross-stitch rose, another view from the video",
+     "frame": {
+      "videoId": "uoVull50zSg",
+      "timestamp": 42.2
+     }
+    }
+   ],
+   "video": {
+    "id": "uoVull50zSg",
+    "url": "https://www.youtube.com/watch?v=uoVull50zSg",
+    "title": "Kadhi cotton sets 1599/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-09-23"
+   }
+  },
+  {
+   "id": "product-017",
+   "slug": "wine-cotton-palazzo-set-with-bandhani-dupatta",
+   "name": "Wine cotton palazzo set with bandhani dupatta",
+   "summary": "A budget pure cotton palazzo set with real-mirror dots on the yoke and a long bandhani-dot dupatta.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Dark wine",
+    "Black",
+    "Maroon"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "Straight-cut top",
+    "Real mirror work in dots on the yoke",
+    "Thick cotton palazzo",
+    "Long dotted, bandhani-style printed dupatta"
+   ],
+   "price": 1290,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-22",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "IUGfDI9ME0w",
+     "videoUrl": "https://www.youtube.com/watch?v=IUGfDI9ME0w",
+     "uploadDate": "2026-09-22",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1290,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "IUGfDI9ME0w",
+     "videoUrl": "https://www.youtube.com/watch?v=IUGfDI9ME0w&t=43s",
+     "uploadDate": "2026-09-22",
+     "timestamp": 43,
+     "kind": "speech",
+     "amount": 1290,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-017-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Wine cotton palazzo set with bandhani dupatta, worn full length",
+     "frame": {
+      "videoId": "IUGfDI9ME0w",
+      "timestamp": 21.2
+     }
+    },
+    {
+     "src": "/images/products/product-017-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Wine cotton palazzo set with bandhani dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "IUGfDI9ME0w",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-017-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Wine cotton palazzo set with bandhani dupatta, another view from the video",
+     "frame": {
+      "videoId": "IUGfDI9ME0w",
+      "timestamp": 42.2
+     }
+    }
+   ],
+   "video": {
+    "id": "IUGfDI9ME0w",
+    "url": "https://www.youtube.com/watch?v=IUGfDI9ME0w",
+    "title": "Cotton sets 1290/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-09-22"
+   }
+  },
+  {
+   "id": "product-018",
+   "slug": "navy-cotton-set-with-kalamkari-dupatta",
+   "name": "Navy cotton set with kalamkari dupatta",
+   "summary": "Navy pure cotton with umbrella-and-elephant appliqué on the daman and a multicolour kalamkari dupatta.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Navy blue"
+   ],
+   "sizes": null,
+   "details": [
+    "Side-cut top with collar neck",
+    "Umbrella and elephant appliqué work on the daman",
+    "Small frill on both sides",
+    "Same-colour bottom",
+    "Kalamkari dupatta in contrasting colours"
+   ],
+   "price": 1590,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-18",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "wHfoq0MyA_A",
+     "videoUrl": "https://www.youtube.com/watch?v=wHfoq0MyA_A",
+     "uploadDate": "2026-09-18",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1590,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "wHfoq0MyA_A",
+     "videoUrl": "https://www.youtube.com/watch?v=wHfoq0MyA_A&t=35s",
+     "uploadDate": "2026-09-18",
+     "timestamp": 35,
+     "kind": "speech",
+     "amount": 1590,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-018-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Navy cotton set with kalamkari dupatta, worn full length",
+     "frame": {
+      "videoId": "wHfoq0MyA_A",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-018-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Navy cotton set with kalamkari dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "wHfoq0MyA_A",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-018-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Navy cotton set with kalamkari dupatta, another view from the video",
+     "frame": {
+      "videoId": "wHfoq0MyA_A",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "wHfoq0MyA_A",
+    "url": "https://www.youtube.com/watch?v=wHfoq0MyA_A",
+    "title": "Cotton set only 1590/- freeshipping #trending #viral",
+    "uploadDate": "2026-09-18"
+   }
+  },
+  {
+   "id": "product-019",
+   "slug": "magenta-raw-silk-frock-with-printed-dupatta",
+   "name": "Magenta raw silk frock with printed dupatta",
+   "summary": "Raw silk frocks with woven butis, two-layer flare and a kalamkari-style printed dupatta. Limited stock in the video.",
+   "style": "Frock",
+   "occasions": [],
+   "fabric": "Raw silk",
+   "colours": [
+    "Magenta",
+    "Green",
+    "Rose gold",
+    "Steel green"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Raw silk with woven butis",
+    "Full-length lining",
+    "Two-layer flare with generous gathers",
+    "Long kalamkari-style printed dupatta",
+    "Five colours shown"
+   ],
+   "price": 1650,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-11",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "dBKYhXJp3f8",
+     "videoUrl": "https://www.youtube.com/watch?v=dBKYhXJp3f8",
+     "uploadDate": "2026-09-11",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "dBKYhXJp3f8",
+     "videoUrl": "https://www.youtube.com/watch?v=dBKYhXJp3f8&t=48s",
+     "uploadDate": "2026-09-11",
+     "timestamp": 48,
+     "kind": "on-screen",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-019-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Magenta raw silk frock with printed dupatta, worn full length",
+     "frame": {
+      "videoId": "dBKYhXJp3f8",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-019-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Magenta raw silk frock with printed dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "dBKYhXJp3f8",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-019-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Magenta raw silk frock with printed dupatta, another view from the video",
+     "frame": {
+      "videoId": "dBKYhXJp3f8",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "dBKYhXJp3f8",
+    "url": "https://www.youtube.com/watch?v=dBKYhXJp3f8",
+    "title": "Frock with dupatta set 1650/- free shipping",
+    "uploadDate": "2026-09-11"
+   }
+  },
+  {
+   "id": "product-020",
+   "slug": "yellow-mul-chanderi-set-with-organza-dupatta",
+   "name": "Yellow mul chanderi set with organza dupatta",
+   "summary": "Bright yellow pure mul chanderi with colourful fine embroidery and a scalloped organza dupatta, made for festivals and haldi.",
+   "style": "3-piece set",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Yellow"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Side-cut kurta with cotton lining",
+    "Fine, colourful embroidery all over the kurta",
+    "Comfortable palazzo bottoms",
+    "Organza dupatta with scalloped border and sequin work"
+   ],
+   "price": 1799,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-05",
+   "featured": true,
+   "priceSources": [
+    {
+     "videoId": "hfVQLtlu7_o",
+     "videoUrl": "https://www.youtube.com/watch?v=hfVQLtlu7_o",
+     "uploadDate": "2026-09-05",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1799,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "hfVQLtlu7_o",
+     "videoUrl": "https://www.youtube.com/watch?v=hfVQLtlu7_o&t=48s",
+     "uploadDate": "2026-09-05",
+     "timestamp": 48,
+     "kind": "speech",
+     "amount": 1799,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-020-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Yellow mul chanderi set with organza dupatta, worn full length",
+     "frame": {
+      "videoId": "hfVQLtlu7_o",
+      "timestamp": 0.2
+     }
+    },
+    {
+     "src": "/images/products/product-020-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Yellow mul chanderi set with organza dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "hfVQLtlu7_o",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-020-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Yellow mul chanderi set with organza dupatta, another view from the video",
+     "frame": {
+      "videoId": "hfVQLtlu7_o",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "hfVQLtlu7_o",
+    "url": "https://www.youtube.com/watch?v=hfVQLtlu7_o",
+    "title": "Mulchanderi set 1799/- freeshipping @ramanlayas #ramanalayas#trending",
+    "uploadDate": "2026-09-05"
+   }
+  },
+  {
+   "id": "product-021",
+   "slug": "mehndi-green-mul-chanderi-set",
+   "name": "Mehndi green mul chanderi set",
+   "summary": "Mehndi green mul chanderi with heavy thread embroidery and sequins on the yoke, and a shawl-type scalloped dupatta.",
+   "style": "3-piece set",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Mehndi green"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "Side-cut kurta with cotton lining",
+    "Heavy thread embroidery with sequin work: flowers and leaves",
+    "Pure mul chanderi bottom",
+    "Shawl-type mul chanderi dupatta with scalloped border and embroidery"
+   ],
+   "price": 1850,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-05",
+   "featured": true,
+   "priceSources": [
+    {
+     "videoId": "YGIDhx2gCyc",
+     "videoUrl": "https://www.youtube.com/watch?v=YGIDhx2gCyc",
+     "uploadDate": "2026-09-05",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1850,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "YGIDhx2gCyc",
+     "videoUrl": "https://www.youtube.com/watch?v=YGIDhx2gCyc&t=43s",
+     "uploadDate": "2026-09-05",
+     "timestamp": 43,
+     "kind": "speech",
+     "amount": 1850,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-021-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mehndi green mul chanderi set, worn full length",
+     "frame": {
+      "videoId": "YGIDhx2gCyc",
+      "timestamp": 33.2
+     }
+    },
+    {
+     "src": "/images/products/product-021-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mehndi green mul chanderi set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "YGIDhx2gCyc",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-021-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mehndi green mul chanderi set, another view from the video",
+     "frame": {
+      "videoId": "YGIDhx2gCyc",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "YGIDhx2gCyc",
+    "url": "https://www.youtube.com/watch?v=YGIDhx2gCyc",
+    "title": "Mulchanderi set @ramanalays 1850/- freeshipping #trending#dresses",
+    "uploadDate": "2026-09-05"
+   }
+  },
+  {
+   "id": "product-022",
+   "slug": "lemon-jaipur-cotton-set-with-pink-embroidery",
+   "name": "Lemon Jaipur cotton set with pink embroidery",
+   "summary": "Pure Jaipur cotton with full-length lining and pretty contrast embroidery, even along the side slits.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Jaipur cotton",
+   "colours": [
+    "Pale lemon with pink embroidery",
+    "With blue flowers"
+   ],
+   "sizes": "M to XXL (38–46)",
+   "details": [
+    "Full-length lining",
+    "Contrast embroidery on the kurta and sleeves",
+    "Side slits edged with embroidery like lace",
+    "Mul cotton dupatta",
+    "Two colour options"
+   ],
+   "price": 1650,
+   "currency": "INR",
+   "priceConfidence": "medium",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-09-04",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "BmwYSUgKzIA",
+     "videoUrl": "https://www.youtube.com/watch?v=BmwYSUgKzIA",
+     "uploadDate": "2026-09-04",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "BmwYSUgKzIA",
+     "videoUrl": "https://www.youtube.com/watch?v=BmwYSUgKzIA&t=41s",
+     "uploadDate": "2026-09-04",
+     "timestamp": 41,
+     "kind": "speech",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-022-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lemon Jaipur cotton set with pink embroidery, worn full length",
+     "frame": {
+      "videoId": "BmwYSUgKzIA",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-022-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lemon Jaipur cotton set with pink embroidery, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "BmwYSUgKzIA",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-022-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lemon Jaipur cotton set with pink embroidery, another view from the video",
+     "frame": {
+      "videoId": "BmwYSUgKzIA",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "BmwYSUgKzIA",
+    "url": "https://www.youtube.com/watch?v=BmwYSUgKzIA",
+    "title": "Pure cotton set with lining 1599/-freeshipping @Ramanalayas #trending #viral",
+    "uploadDate": "2026-09-04"
+   }
+  },
+  {
+   "id": "product-023",
+   "slug": "elephant-grey-mul-chanderi-straight-cut-set",
+   "name": "Elephant grey mul chanderi straight-cut set",
+   "summary": "A rare greyish-black mul chanderi, cut straight instead of A-line, with a grand embroidered yoke and a shawl dupatta embroidered on both sides.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Elephant grey",
+    "Teal blue"
+   ],
+   "sizes": null,
+   "details": [
+    "Straight-cut kurta with polyester lining",
+    "Fully embroidered yoke",
+    "Shawl-type dupatta embroidered on both sides",
+    "Also in teal blue"
+   ],
+   "price": 1599,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-08-29",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "ECyhns6YNv0",
+     "videoUrl": "https://www.youtube.com/watch?v=ECyhns6YNv0&t=54s",
+     "uploadDate": "2026-08-29",
+     "timestamp": 54,
+     "kind": "speech",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-023-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Elephant grey mul chanderi straight-cut set, worn full length",
+     "frame": {
+      "videoId": "ECyhns6YNv0",
+      "timestamp": 9.2
+     }
+    },
+    {
+     "src": "/images/products/product-023-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Elephant grey mul chanderi straight-cut set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "ECyhns6YNv0",
+      "timestamp": 27.2
+     }
+    },
+    {
+     "src": "/images/products/product-023-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Elephant grey mul chanderi straight-cut set, another view from the video",
+     "frame": {
+      "videoId": "ECyhns6YNv0",
+      "timestamp": 45.2
+     }
+    }
+   ],
+   "video": {
+    "id": "ECyhns6YNv0",
+    "url": "https://www.youtube.com/watch?v=ECyhns6YNv0",
+    "title": "Mulchanderi  sets @Ramanalayas #trending",
+    "uploadDate": "2026-08-29"
+   }
+  },
+  {
+   "id": "product-024",
+   "slug": "royal-blue-jamdani-frock-with-tissue-border",
+   "name": "Royal blue jamdani frock with tissue border",
+   "summary": "Muslin jamdani frocks with leaves woven all over and a tissue border, for a traditional look at festivals and temples.",
+   "style": "Frock",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Jamdani",
+   "colours": [
+    "Royal blue",
+    "Yellow with orange border",
+    "Bottle green with purple border",
+    "White with peach border",
+    "Black with dark pink border",
+    "Baby pink with orange border",
+    "Wine with pink border"
+   ],
+   "sizes": null,
+   "details": [
+    "Jamdani weave on muslin, with lining",
+    "Tissue border, also woven",
+    "Seven colour combinations"
+   ],
+   "price": 1699,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-08-24",
+   "featured": true,
+   "priceSources": [
+    {
+     "videoId": "84Ykubu_tZ0",
+     "videoUrl": "https://www.youtube.com/watch?v=84Ykubu_tZ0",
+     "uploadDate": "2026-08-24",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1699,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "84Ykubu_tZ0",
+     "videoUrl": "https://www.youtube.com/watch?v=84Ykubu_tZ0&t=55s",
+     "uploadDate": "2026-08-24",
+     "timestamp": 55,
+     "kind": "speech",
+     "amount": 1699,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-024-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Royal blue jamdani frock with tissue border, worn full length",
+     "frame": {
+      "videoId": "84Ykubu_tZ0",
+      "timestamp": 9.2
+     }
+    },
+    {
+     "src": "/images/products/product-024-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Royal blue jamdani frock with tissue border, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "84Ykubu_tZ0",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-024-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Royal blue jamdani frock with tissue border, another view from the video",
+     "frame": {
+      "videoId": "84Ykubu_tZ0",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "84Ykubu_tZ0",
+    "url": "https://www.youtube.com/watch?v=84Ykubu_tZ0",
+    "title": "Festival wear frocks 1699/- freeshipping #ramanalayas",
+    "uploadDate": "2026-08-24"
+   }
+  },
+  {
+   "id": "product-025",
+   "slug": "coral-mangalagiri-cotton-set-with-floral-dupatta",
+   "name": "Coral Mangalagiri cotton set with floral dupatta",
+   "summary": "Pure Mangalagiri with contrast white cotton bottoms and a very colourful floral dupatta.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mangalagiri cotton",
+   "colours": [
+    "Dark peach",
+    "Lilac with purple dupatta",
+    "Elephant grey with baby pink",
+    "Baby pink with glass blue",
+    "Lavender with white",
+    "Sky blue with baby pink"
+   ],
+   "sizes": "L to XXL",
+   "details": [
+    "Side-cut kurta, full-length lining on both sides",
+    "Contrast white cotton bottoms",
+    "Fully floral dupatta",
+    "Six colour combinations"
+   ],
+   "price": 2650,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-08-20",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "_04hlVYNWhM",
+     "videoUrl": "https://www.youtube.com/watch?v=_04hlVYNWhM",
+     "uploadDate": "2026-08-20",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 2650,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "_04hlVYNWhM",
+     "videoUrl": "https://www.youtube.com/watch?v=_04hlVYNWhM&t=51s",
+     "uploadDate": "2026-08-20",
+     "timestamp": 51,
+     "kind": "speech",
+     "amount": 2650,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-025-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Coral Mangalagiri cotton set with floral dupatta, worn full length",
+     "frame": {
+      "videoId": "_04hlVYNWhM",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-025-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Coral Mangalagiri cotton set with floral dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "_04hlVYNWhM",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-025-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Coral Mangalagiri cotton set with floral dupatta, another view from the video",
+     "frame": {
+      "videoId": "_04hlVYNWhM",
+      "timestamp": 48.2
+     }
+    }
+   ],
+   "video": {
+    "id": "_04hlVYNWhM",
+    "url": "https://www.youtube.com/watch?v=_04hlVYNWhM",
+    "title": "Pure mangalagiri dresses 2650/- free shipping #ramanalayas",
+    "uploadDate": "2026-08-20"
+   }
+  },
+  {
+   "id": "product-026",
+   "slug": "black-narayanpet-frock-with-peacock-border",
+   "name": "Black Narayanpet frock with peacock border",
+   "summary": "Long pure Narayanpet cotton frocks with woven dots, a double peacock border and lots of gathers.",
+   "style": "Frock",
+   "occasions": [],
+   "fabric": "Narayanpet cotton",
+   "colours": [
+    "Black with maroon border",
+    "Chocolate with maroon border",
+    "Beige with maroon border",
+    "Bottle green with yellow border"
+   ],
+   "sizes": "L to XXL",
+   "details": [
+    "Long length with woven dots all over",
+    "Plenty of frill and gathers",
+    "Double border with peacocks; single border on the sleeves",
+    "With lining"
+   ],
+   "price": 1899,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-08-18",
+   "featured": true,
+   "priceSources": [
+    {
+     "videoId": "7pXuYLck8As",
+     "videoUrl": "https://www.youtube.com/watch?v=7pXuYLck8As",
+     "uploadDate": "2026-08-18",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1899,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "7pXuYLck8As",
+     "videoUrl": "https://www.youtube.com/watch?v=7pXuYLck8As&t=56s",
+     "uploadDate": "2026-08-18",
+     "timestamp": 56,
+     "kind": "speech",
+     "amount": 1899,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-026-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Black Narayanpet frock with peacock border, worn full length",
+     "frame": {
+      "videoId": "7pXuYLck8As",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-026-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Black Narayanpet frock with peacock border, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "7pXuYLck8As",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-026-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Black Narayanpet frock with peacock border, another view from the video",
+     "frame": {
+      "videoId": "7pXuYLck8As",
+      "timestamp": 45.2
+     }
+    }
+   ],
+   "video": {
+    "id": "7pXuYLck8As",
+    "url": "https://www.youtube.com/watch?v=7pXuYLck8As",
+    "title": "Narayanpet cottonfrocks 1899 freeshipping #ramanalayas",
+    "uploadDate": "2026-08-18"
+   }
+  },
+  {
+   "id": "product-027",
+   "slug": "teal-kalanetha-set-with-gold-zari-dupatta",
+   "name": "Teal kalanetha set with gold zari dupatta",
+   "summary": "Kalanetha cotton with an embroidered yoke, contrast black bottom, and a long black dupatta with gold zari.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Kalanetha cotton",
+   "colours": [
+    "Blue-green with black",
+    "Maroon with black"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Kalanetha-weave top with polyester full-length lining",
+    "Embroidered yoke",
+    "Contrast black bottom and dupatta",
+    "Long dupatta with gold zari, easy to pair with other sets"
+   ],
+   "price": 1590,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-08-14",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "ylHFnkhEq64",
+     "videoUrl": "https://www.youtube.com/watch?v=ylHFnkhEq64&t=53s",
+     "uploadDate": "2026-08-14",
+     "timestamp": 53,
+     "kind": "speech",
+     "amount": 1590,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-027-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal kalanetha set with gold zari dupatta, worn full length",
+     "frame": {
+      "videoId": "ylHFnkhEq64",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-027-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal kalanetha set with gold zari dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "ylHFnkhEq64",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-027-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Teal kalanetha set with gold zari dupatta, another view from the video",
+     "frame": {
+      "videoId": "ylHFnkhEq64",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "ylHFnkhEq64",
+    "url": "https://www.youtube.com/watch?v=ylHFnkhEq64",
+    "title": "3 pc sets in budget @Ramanalayas",
+    "uploadDate": "2026-08-14"
+   }
+  },
+  {
+   "id": "product-028",
+   "slug": "chocolate-cotton-set-with-brush-painted-dupatta",
+   "name": "Chocolate cotton set with brush-painted dupatta",
+   "summary": "Premium pure cotton with colourful hand work and beads on the yoke and a hand brush-painted mul cotton dupatta.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Chocolate",
+    "Rust",
+    "Blue"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "Side-cut top with frill at the front",
+    "Hand work and bead work on the yoke",
+    "Hand brush-painted mul cotton dupatta",
+    "Same-colour palazzo"
+   ],
+   "price": 1799,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-21",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "CYDPxPslTJw",
+     "videoUrl": "https://www.youtube.com/watch?v=CYDPxPslTJw",
+     "uploadDate": "2026-07-21",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1799,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "CYDPxPslTJw",
+     "videoUrl": "https://www.youtube.com/watch?v=CYDPxPslTJw&t=55s",
+     "uploadDate": "2026-07-21",
+     "timestamp": 55,
+     "kind": "speech",
+     "amount": 1799,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-028-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Chocolate cotton set with brush-painted dupatta, worn full length",
+     "frame": {
+      "videoId": "CYDPxPslTJw",
+      "timestamp": 0.2
+     }
+    },
+    {
+     "src": "/images/products/product-028-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Chocolate cotton set with brush-painted dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "CYDPxPslTJw",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-028-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Chocolate cotton set with brush-painted dupatta, another view from the video",
+     "frame": {
+      "videoId": "CYDPxPslTJw",
+      "timestamp": 54.2
+     }
+    }
+   ],
+   "video": {
+    "id": "CYDPxPslTJw",
+    "url": "https://www.youtube.com/watch?v=CYDPxPslTJw",
+    "title": "Premium cotton sets 1799/- free shipping @Ramanalayas",
+    "uploadDate": "2026-07-21"
+   }
+  },
+  {
+   "id": "product-029",
+   "slug": "orange-flex-cotton-co-ord-set",
+   "name": "Orange flex cotton co-ord set",
+   "summary": "A thick flex cotton co-ord that looks plain until you see the stitched yoke with real mirrors and Chinese collar.",
+   "style": "Co-ord set",
+   "occasions": [
+    "Office wear"
+   ],
+   "fabric": "Flex cotton",
+   "colours": [
+    "Bright orange",
+    "Wine"
+   ],
+   "sizes": null,
+   "details": [
+    "Straight-cut top",
+    "Stitch detail and real mirrors on the yoke",
+    "Chinese collar",
+    "Palazzo in the same fabric and colour",
+    "Suggested for office and college"
+   ],
+   "price": 1290,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-17",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "9rMzzoRDfnU",
+     "videoUrl": "https://www.youtube.com/watch?v=9rMzzoRDfnU",
+     "uploadDate": "2026-07-17",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1290,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "9rMzzoRDfnU",
+     "videoUrl": "https://www.youtube.com/watch?v=9rMzzoRDfnU&t=55s",
+     "uploadDate": "2026-07-17",
+     "timestamp": 55,
+     "kind": "speech",
+     "amount": 1290,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-029-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Orange flex cotton co-ord set, worn full length",
+     "frame": {
+      "videoId": "9rMzzoRDfnU",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-029-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Orange flex cotton co-ord set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "9rMzzoRDfnU",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-029-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Orange flex cotton co-ord set, another view from the video",
+     "frame": {
+      "videoId": "9rMzzoRDfnU",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "9rMzzoRDfnU",
+    "url": "https://www.youtube.com/watch?v=9rMzzoRDfnU",
+    "title": "Coord set 1290/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-07-17"
+   }
+  },
+  {
+   "id": "product-030",
+   "slug": "pink-dabu-cotton-set-with-real-mirrors",
+   "name": "Pink dabu cotton set with real mirrors",
+   "summary": "Thick dabu cotton in pink with an embroidered neckline set with real mirrors; works as a 2-piece too.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Dabu cotton",
+   "colours": [
+    "Pink",
+    "Brick"
+   ],
+   "sizes": "L to 3XL",
+   "details": [
+    "A-line kurta with pockets on both sides",
+    "Neck embroidery with real mirrors",
+    "Palazzo bottom",
+    "Mul cotton dupatta with embroidered flowers"
+   ],
+   "price": 1799,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-14",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "L1elBi8XIqA",
+     "videoUrl": "https://www.youtube.com/watch?v=L1elBi8XIqA",
+     "uploadDate": "2026-07-14",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1799,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-030-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Pink dabu cotton set with real mirrors, worn full length",
+     "frame": {
+      "videoId": "L1elBi8XIqA",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-030-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Pink dabu cotton set with real mirrors, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "L1elBi8XIqA",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-030-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Pink dabu cotton set with real mirrors, another view from the video",
+     "frame": {
+      "videoId": "L1elBi8XIqA",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "L1elBi8XIqA",
+    "url": "https://www.youtube.com/watch?v=L1elBi8XIqA",
+    "title": "Cotton sets @ramanalayas 1799 freeshipping #trending#ytshorts",
+    "uploadDate": "2026-07-14"
+   }
+  },
+  {
+   "id": "product-031",
+   "slug": "green-mul-cotton-set-with-applique-flowers",
+   "name": "Green mul cotton set with appliqué flowers",
+   "summary": "Mul cotton with cotton lining and bold maroon-red appliqué flowers running down one side.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mul cotton",
+   "colours": [
+    "Green",
+    "Chocolate"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "A-line kurta with cotton lining",
+    "Maroon-red appliqué flower on the shoulder and a bunch of flowers down one side",
+    "Contrast appliqué on the sleeves",
+    "Mul cotton dupatta with lace"
+   ],
+   "price": 1899,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-10",
+   "featured": true,
+   "priceSources": [
+    {
+     "videoId": "OS76ZTUT11s",
+     "videoUrl": "https://www.youtube.com/watch?v=OS76ZTUT11s",
+     "uploadDate": "2026-07-10",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1899,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-031-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Green mul cotton set with appliqué flowers, worn full length",
+     "frame": {
+      "videoId": "OS76ZTUT11s",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-031-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Green mul cotton set with appliqué flowers, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "OS76ZTUT11s",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-031-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Green mul cotton set with appliqué flowers, another view from the video",
+     "frame": {
+      "videoId": "OS76ZTUT11s",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "OS76ZTUT11s",
+    "url": "https://www.youtube.com/watch?v=OS76ZTUT11s",
+    "title": "Mulcotton sets 1899/- free shipping @Ramanalayas #trending",
+    "uploadDate": "2026-07-10"
+   }
+  },
+  {
+   "id": "product-032",
+   "slug": "sandal-slub-cotton-2-piece-kurta-set",
+   "name": "Sandal slub cotton 2-piece kurta set",
+   "summary": "Slub cotton kurta and palazzo with red-and-blue embroidery on the yoke, sleeves and pockets.",
+   "style": "2-piece set",
+   "occasions": [],
+   "fabric": "Slub cotton",
+   "colours": [
+    "Sandal",
+    "Teal blue",
+    "Chocolate"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "A-line kurta with pockets on both sides",
+    "Red and blue embroidery on yoke, sleeves and pockets",
+    "Palazzo in the same colour",
+    "No dupatta"
+   ],
+   "price": 1350,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-09",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "6AHoOwuUytM",
+     "videoUrl": "https://www.youtube.com/watch?v=6AHoOwuUytM",
+     "uploadDate": "2026-07-09",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1350,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "6AHoOwuUytM",
+     "videoUrl": "https://www.youtube.com/watch?v=6AHoOwuUytM&t=44s",
+     "uploadDate": "2026-07-09",
+     "timestamp": 44,
+     "kind": "speech",
+     "amount": 1350,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-032-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Sandal slub cotton 2-piece kurta set, worn full length",
+     "frame": {
+      "videoId": "6AHoOwuUytM",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-032-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Sandal slub cotton 2-piece kurta set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "6AHoOwuUytM",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-032-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Sandal slub cotton 2-piece kurta set, another view from the video",
+     "frame": {
+      "videoId": "6AHoOwuUytM",
+      "timestamp": 42.2
+     }
+    }
+   ],
+   "video": {
+    "id": "6AHoOwuUytM",
+    "url": "https://www.youtube.com/watch?v=6AHoOwuUytM",
+    "title": "Slub cotton 2pc kurti sets @Ramanalayas 1350/- free shipping",
+    "uploadDate": "2026-07-09"
+   }
+  },
+  {
+   "id": "product-033",
+   "slug": "dark-grey-mul-chanderi-party-set-with-zari-dupatta",
+   "name": "Dark grey mul chanderi party set with zari dupatta",
+   "summary": "Party wear in pure mul chanderi with cotton lining, a hand-worked zardozi and knot-work yoke with real mirrors, and a striped zari dupatta.",
+   "style": "3-piece set",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Dark grey",
+    "White",
+    "Light ash",
+    "Rust orange",
+    "Chocolate",
+    "Dark chocolate",
+    "Powder blue"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "A-line top with small frill",
+    "Hand-worked zardozi and knot work with real mirrors on the yoke",
+    "Long dupatta with zari stripes",
+    "Seven colours"
+   ],
+   "price": 2250,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-08",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "6DqsXnd5dDg",
+     "videoUrl": "https://www.youtube.com/watch?v=6DqsXnd5dDg&t=55s",
+     "uploadDate": "2026-07-08",
+     "timestamp": 55,
+     "kind": "speech",
+     "amount": 2250,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-033-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Dark grey mul chanderi party set with zari dupatta, worn full length",
+     "frame": {
+      "videoId": "6DqsXnd5dDg",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-033-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Dark grey mul chanderi party set with zari dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "6DqsXnd5dDg",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-033-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Dark grey mul chanderi party set with zari dupatta, another view from the video",
+     "frame": {
+      "videoId": "6DqsXnd5dDg",
+      "timestamp": 45.2
+     }
+    }
+   ],
+   "video": {
+    "id": "6DqsXnd5dDg",
+    "url": "https://www.youtube.com/watch?v=6DqsXnd5dDg",
+    "title": "Pure malchanderi sets party wear @Ramanalayas 9789469849",
+    "uploadDate": "2026-07-08"
+   }
+  },
+  {
+   "id": "product-034",
+   "slug": "baby-pink-cotton-set-with-panel-palazzo",
+   "name": "Baby pink cotton set with panel palazzo",
+   "summary": "Pastel pure cotton with small florals, a detailed yoke with lace, and a panel palazzo with a big-print border.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Baby pink",
+    "Pastel green"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Side-cut top with small floral print",
+    "Detailed yoke work with lace",
+    "Panel palazzo with big-print border",
+    "Floral pure cotton dupatta with borders"
+   ],
+   "price": 1699,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-05",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "or_AfSH90j0",
+     "videoUrl": "https://www.youtube.com/watch?v=or_AfSH90j0",
+     "uploadDate": "2026-07-05",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1699,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "or_AfSH90j0",
+     "videoUrl": "https://www.youtube.com/watch?v=or_AfSH90j0&t=45s",
+     "uploadDate": "2026-07-05",
+     "timestamp": 45,
+     "kind": "speech",
+     "amount": 1699,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-034-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Baby pink cotton set with panel palazzo, worn full length",
+     "frame": {
+      "videoId": "or_AfSH90j0",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-034-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Baby pink cotton set with panel palazzo, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "or_AfSH90j0",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-034-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Baby pink cotton set with panel palazzo, another view from the video",
+     "frame": {
+      "videoId": "or_AfSH90j0",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "or_AfSH90j0",
+    "url": "https://www.youtube.com/watch?v=or_AfSH90j0",
+    "title": "Cotton sets 1699/- freeshipping @Ramanalayas",
+    "uploadDate": "2026-07-05"
+   }
+  },
+  {
+   "id": "product-035",
+   "slug": "tomato-red-cotton-set-with-floral-embroidery",
+   "name": "Tomato red cotton set with floral embroidery",
+   "summary": "Daily-wear pure cotton in tomato red, with embroidered flowers on the daman and a mul cotton dupatta with butis.",
+   "style": "3-piece set",
+   "occasions": [
+    "Daily wear"
+   ],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Tomato red",
+    "Dark navy blue"
+   ],
+   "sizes": null,
+   "details": [
+    "A-line top with machine embroidery on the daman",
+    "Frill at the yoke",
+    "Bottom and dupatta in the same colour",
+    "Mul cotton dupatta with butis"
+   ],
+   "price": 1550,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-03",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "cv6VEx7BCuU",
+     "videoUrl": "https://www.youtube.com/watch?v=cv6VEx7BCuU&t=32s",
+     "uploadDate": "2026-07-03",
+     "timestamp": 32,
+     "kind": "speech",
+     "amount": 1550,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-035-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Tomato red cotton set with floral embroidery, worn full length",
+     "frame": {
+      "videoId": "cv6VEx7BCuU",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-035-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Tomato red cotton set with floral embroidery, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "cv6VEx7BCuU",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-035-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Tomato red cotton set with floral embroidery, another view from the video",
+     "frame": {
+      "videoId": "cv6VEx7BCuU",
+      "timestamp": 30.2
+     }
+    }
+   ],
+   "video": {
+    "id": "cv6VEx7BCuU",
+    "url": "https://www.youtube.com/watch?v=cv6VEx7BCuU",
+    "title": "Cotton sets @Ramanalayas #trending",
+    "uploadDate": "2026-07-03"
+   }
+  },
+  {
+   "id": "product-036",
+   "slug": "maroon-ajrakh-cotton-set-with-lehariya-dupatta",
+   "name": "Maroon ajrakh cotton set with lehariya dupatta",
+   "summary": "Pure cotton ajrakh: maroon with a black ajrakh yoke and border, and a contrasting lehariya-style ajrakh dupatta.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Maroon with black",
+    "Black with maroon"
+   ],
+   "sizes": "L to 3XL",
+   "details": [
+    "Side-cut kurta",
+    "Black ajrakh print with leaves on the yoke",
+    "Maroon bottom with black lace",
+    "Long lehariya-style ajrakh dupatta"
+   ],
+   "price": 1650,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-07-02",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "ZKchz7oF6cI",
+     "videoUrl": "https://www.youtube.com/watch?v=ZKchz7oF6cI",
+     "uploadDate": "2026-07-02",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "ZKchz7oF6cI",
+     "videoUrl": "https://www.youtube.com/watch?v=ZKchz7oF6cI&t=56s",
+     "uploadDate": "2026-07-02",
+     "timestamp": 56,
+     "kind": "speech",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-036-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Maroon ajrakh cotton set with lehariya dupatta, worn full length",
+     "frame": {
+      "videoId": "ZKchz7oF6cI",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-036-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Maroon ajrakh cotton set with lehariya dupatta, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "ZKchz7oF6cI",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-036-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Maroon ajrakh cotton set with lehariya dupatta, another view from the video",
+     "frame": {
+      "videoId": "ZKchz7oF6cI",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "ZKchz7oF6cI",
+    "url": "https://www.youtube.com/watch?v=ZKchz7oF6cI",
+    "title": "Cotton ajrakhs 1650/- free shipping @Ramanalayas",
+    "uploadDate": "2026-07-02"
+   }
+  },
+  {
+   "id": "product-037",
+   "slug": "ash-narayanpet-frock-with-zari-border",
+   "name": "Ash Narayanpet frock with zari border",
+   "summary": "Kalanetha Narayanpet cotton frocks with zari borders, a pocket and pure cotton lining, in six to seven colours.",
+   "style": "Frock",
+   "occasions": [],
+   "fabric": "Narayanpet cotton",
+   "colours": [
+    "Ash with black border",
+    "Purple with pink",
+    "Mustard with pink and green",
+    "Bright pink with snuff",
+    "Golden yellow with purple",
+    "Wine with rust"
+   ],
+   "sizes": "Up to XXL",
+   "details": [
+    "Kalanetha weave with zari border",
+    "Pocket",
+    "Pure cotton lining",
+    "Six to seven colour combinations"
+   ],
+   "price": 1750,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-06-26",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "gwqpQ15_39I",
+     "videoUrl": "https://www.youtube.com/watch?v=gwqpQ15_39I",
+     "uploadDate": "2026-06-26",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1750,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "gwqpQ15_39I",
+     "videoUrl": "https://www.youtube.com/watch?v=gwqpQ15_39I&t=55s",
+     "uploadDate": "2026-06-26",
+     "timestamp": 55,
+     "kind": "on-screen",
+     "amount": 1750,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-037-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Ash Narayanpet frock with zari border, worn full length",
+     "frame": {
+      "videoId": "gwqpQ15_39I",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-037-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Ash Narayanpet frock with zari border, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "gwqpQ15_39I",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-037-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Ash Narayanpet frock with zari border, another view from the video",
+     "frame": {
+      "videoId": "gwqpQ15_39I",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "gwqpQ15_39I",
+    "url": "https://www.youtube.com/watch?v=gwqpQ15_39I",
+    "title": "Narayanpet frocks 1750/- free shipping @Ramanalayas",
+    "uploadDate": "2026-06-26"
+   }
+  },
+  {
+   "id": "product-038",
+   "slug": "yellow-ajrakh-angrakha-cotton-set",
+   "name": "Yellow ajrakh angrakha cotton set",
+   "summary": "Ajrakh and black block prints on yellow, an angrakha neck and a sequin chakra motif.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Yellow",
+    "Mehndi green",
+    "Dark rust orange"
+   ],
+   "sizes": "L (40) to 3XL (46)",
+   "details": [
+    "Side-cut top with angrakha neck and pocket",
+    "Black block print down one side with a round sequin chakra",
+    "Ajrakh-print sleeves",
+    "Block-printed dupatta"
+   ],
+   "price": 1799,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-06-18",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "pKazpTnAk-c",
+     "videoUrl": "https://www.youtube.com/watch?v=pKazpTnAk-c",
+     "uploadDate": "2026-06-18",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1799,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-038-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Yellow ajrakh angrakha cotton set, worn full length",
+     "frame": {
+      "videoId": "pKazpTnAk-c",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-038-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Yellow ajrakh angrakha cotton set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "pKazpTnAk-c",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-038-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Yellow ajrakh angrakha cotton set, another view from the video",
+     "frame": {
+      "videoId": "pKazpTnAk-c",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "pKazpTnAk-c",
+    "url": "https://www.youtube.com/watch?v=pKazpTnAk-c",
+    "title": "Cotton sets @1799/- free shipping",
+    "uploadDate": "2026-06-18"
+   }
+  },
+  {
+   "id": "product-039",
+   "slug": "lemon-mul-cotton-set-with-lace-palazzo",
+   "name": "Lemon mul cotton set with lace palazzo",
+   "summary": "Breathable pure mul cotton with lining, contrast embroidered flowers, and a palazzo finished with lace.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mul cotton",
+   "colours": [
+    "Pastel lemon yellow",
+    "Peach"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "A-line top with contrast embroidered flowers",
+    "Embroidered yoke with tassels; embroidered sleeves",
+    "Palazzo with lace",
+    "Mul cotton dupatta with contrast lace"
+   ],
+   "price": 1899,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-06-18",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "qWYzWwz_w_c",
+     "videoUrl": "https://www.youtube.com/watch?v=qWYzWwz_w_c",
+     "uploadDate": "2026-06-18",
+     "timestamp": null,
+     "kind": "title",
+     "amount": 1899,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-039-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lemon mul cotton set with lace palazzo, worn full length",
+     "frame": {
+      "videoId": "qWYzWwz_w_c",
+      "timestamp": 0.2
+     }
+    },
+    {
+     "src": "/images/products/product-039-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lemon mul cotton set with lace palazzo, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "qWYzWwz_w_c",
+      "timestamp": 9.2
+     }
+    },
+    {
+     "src": "/images/products/product-039-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Lemon mul cotton set with lace palazzo, another view from the video",
+     "frame": {
+      "videoId": "qWYzWwz_w_c",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "qWYzWwz_w_c",
+    "url": "https://www.youtube.com/watch?v=qWYzWwz_w_c",
+    "title": "Mulcotton sets 1899/- free shipping #ramanalayas",
+    "uploadDate": "2026-06-18"
+   }
+  },
+  {
+   "id": "product-040",
+   "slug": "green-floral-cotton-daily-wear-set",
+   "name": "Green floral cotton daily-wear set",
+   "summary": "A budget pure cotton daily-wear set with floral prints, a laced neckline and a floral mul cotton dupatta.",
+   "style": "3-piece set",
+   "occasions": [
+    "Daily wear"
+   ],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Green",
+    "Bright red",
+    "Yellow"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Floral top with laced neck",
+    "Pocket on one side",
+    "Plain bottom",
+    "Floral mul cotton dupatta"
+   ],
+   "price": 1299,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-06-12",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "-sqyrsa1Rng",
+     "videoUrl": "https://www.youtube.com/watch?v=-sqyrsa1Rng&t=30s",
+     "uploadDate": "2026-06-12",
+     "timestamp": 30,
+     "kind": "speech",
+     "amount": 1299,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-040-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Green floral cotton daily-wear set, worn full length",
+     "frame": {
+      "videoId": "-sqyrsa1Rng",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-040-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Green floral cotton daily-wear set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "-sqyrsa1Rng",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-040-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Green floral cotton daily-wear set, another view from the video",
+     "frame": {
+      "videoId": "-sqyrsa1Rng",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "-sqyrsa1Rng",
+    "url": "https://www.youtube.com/watch?v=-sqyrsa1Rng",
+    "title": "Cotton sets @ramanalayas",
+    "uploadDate": "2026-06-12"
+   }
+  },
+  {
+   "id": "product-041",
+   "slug": "wine-cotton-anarkali-style-2-piece-with-mirrors",
+   "name": "Wine cotton anarkali-style 2-piece with mirrors",
+   "summary": "A full-flare pure cotton two-piece that looks like an anarkali, with mirror work at the yoke and sleeves. No dupatta.",
+   "style": "2-piece set",
+   "occasions": [],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Dark wine",
+    "Glass blue",
+    "Dark onion"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Chinese collar with frill and real mirrors on the yoke",
+    "Three-quarter sleeves with embroidery and real mirrors",
+    "Full-length top with lots of flare",
+    "Palazzo bottom"
+   ],
+   "price": 1950,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-06-06",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "GJYQiSYoKlc",
+     "videoUrl": "https://www.youtube.com/watch?v=GJYQiSYoKlc&t=50s",
+     "uploadDate": "2026-06-06",
+     "timestamp": 50,
+     "kind": "speech",
+     "amount": 1950,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-041-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Wine cotton anarkali-style 2-piece with mirrors, worn full length",
+     "frame": {
+      "videoId": "GJYQiSYoKlc",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-041-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Wine cotton anarkali-style 2-piece with mirrors, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "GJYQiSYoKlc",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-041-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Wine cotton anarkali-style 2-piece with mirrors, another view from the video",
+     "frame": {
+      "videoId": "GJYQiSYoKlc",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "GJYQiSYoKlc",
+    "url": "https://www.youtube.com/watch?v=GJYQiSYoKlc",
+    "title": "Premium cotton Coord set #ramanalayas",
+    "uploadDate": "2026-06-06"
+   }
+  },
+  {
+   "id": "product-042",
+   "slug": "dark-green-premium-cotton-set-with-embroidery",
+   "name": "Dark green premium cotton set with embroidery",
+   "summary": "An official-looking premium cotton set with cotton lining and contrast embroidery across the daman and sleeves.",
+   "style": "3-piece set",
+   "occasions": [
+    "Office wear"
+   ],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Dark green",
+    "Rust orange"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Contrast embroidery on the daman and sleeves",
+    "Cotton lining front and back",
+    "Same-colour bottom",
+    "Long mul cotton dupatta with embroidered butis and tassels"
+   ],
+   "price": 1850,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-06-03",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "FjB1bTtMlzI",
+     "videoUrl": "https://www.youtube.com/watch?v=FjB1bTtMlzI&t=43s",
+     "uploadDate": "2026-06-03",
+     "timestamp": 43,
+     "kind": "speech",
+     "amount": 1850,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-042-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Dark green premium cotton set with embroidery, worn full length",
+     "frame": {
+      "videoId": "FjB1bTtMlzI",
+      "timestamp": 0.2
+     }
+    },
+    {
+     "src": "/images/products/product-042-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Dark green premium cotton set with embroidery, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "FjB1bTtMlzI",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-042-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Dark green premium cotton set with embroidery, another view from the video",
+     "frame": {
+      "videoId": "FjB1bTtMlzI",
+      "timestamp": 36.2
+     }
+    }
+   ],
+   "video": {
+    "id": "FjB1bTtMlzI",
+    "url": "https://www.youtube.com/watch?v=FjB1bTtMlzI",
+    "title": "Premium cotton set with cotton lining #ramanalayas #dresses",
+    "uploadDate": "2026-06-03"
+   }
+  },
+  {
+   "id": "product-043",
+   "slug": "grey-floral-premium-cotton-set",
+   "name": "Grey floral premium cotton set",
+   "summary": "Contrast florals on grey premium cotton, with a plain bottom and a printed mul cotton dupatta in the same theme.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Dark grey",
+    "Sea green"
+   ],
+   "sizes": null,
+   "details": [
+    "Side-cut top",
+    "Plain same-colour bottom with pocket",
+    "Printed mul cotton dupatta",
+    "Neckline with tassels"
+   ],
+   "price": 1599,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-05-20",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "zdeW4vdojV0",
+     "videoUrl": "https://www.youtube.com/watch?v=zdeW4vdojV0&t=41s",
+     "uploadDate": "2026-05-20",
+     "timestamp": 41,
+     "kind": "speech",
+     "amount": 1599,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-043-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Grey floral premium cotton set, worn full length",
+     "frame": {
+      "videoId": "zdeW4vdojV0",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-043-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Grey floral premium cotton set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "zdeW4vdojV0",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-043-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Grey floral premium cotton set, another view from the video",
+     "frame": {
+      "videoId": "zdeW4vdojV0",
+      "timestamp": 30.2
+     }
+    }
+   ],
+   "video": {
+    "id": "zdeW4vdojV0",
+    "url": "https://www.youtube.com/watch?v=zdeW4vdojV0",
+    "title": "Floral pure cotton set @Ramanalayas",
+    "uploadDate": "2026-05-20"
+   }
+  },
+  {
+   "id": "product-044",
+   "slug": "white-mul-cotton-set-with-painted-florals",
+   "name": "White mul cotton set with painted florals",
+   "summary": "Colourful florals on white pure mul cotton with lining, and a neckline worked in kardana and hand work.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Mul cotton",
+   "colours": [
+    "White with pink florals",
+    "Creamy white with purple florals"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Side-cut kurta with lining",
+    "Colourful floral prints front and back",
+    "Kardana work and hand work on the neck",
+    "Pure mul cotton dupatta"
+   ],
+   "price": 1650,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-05-18",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "hRXXWG0ASxU",
+     "videoUrl": "https://www.youtube.com/watch?v=hRXXWG0ASxU&t=41s",
+     "uploadDate": "2026-05-18",
+     "timestamp": 41,
+     "kind": "speech",
+     "amount": 1650,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-044-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "White mul cotton set with painted florals, worn full length",
+     "frame": {
+      "videoId": "hRXXWG0ASxU",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-044-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "White mul cotton set with painted florals, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "hRXXWG0ASxU",
+      "timestamp": 18.2
+     }
+    },
+    {
+     "src": "/images/products/product-044-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "White mul cotton set with painted florals, another view from the video",
+     "frame": {
+      "videoId": "hRXXWG0ASxU",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "hRXXWG0ASxU",
+    "url": "https://www.youtube.com/watch?v=hRXXWG0ASxU",
+    "title": "Mulcotton sets with floral prints #ramanalayas",
+    "uploadDate": "2026-05-18"
+   }
+  },
+  {
+   "id": "product-045",
+   "slug": "sea-green-crush-mul-chanderi-party-set",
+   "name": "Sea green crush mul chanderi party set",
+   "summary": "Party wear in crush mul chanderi, with detailed embroidery and beads on the yoke and a shawl-type embroidered dupatta.",
+   "style": "3-piece set",
+   "occasions": [
+    "Festive & party"
+   ],
+   "fabric": "Mul chanderi",
+   "colours": [
+    "Sea green",
+    "Light lavender"
+   ],
+   "sizes": null,
+   "details": [
+    "Detailed embroidery and bead work on the yoke",
+    "Fully embroidered sleeves",
+    "Shawl-type dupatta with embroidered border and butis",
+    "Same-colour bottom"
+   ],
+   "price": 2150,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-05-12",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "d7PxKADrXiw",
+     "videoUrl": "https://www.youtube.com/watch?v=d7PxKADrXiw&t=49s",
+     "uploadDate": "2026-05-12",
+     "timestamp": 49,
+     "kind": "speech",
+     "amount": 2150,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-045-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Sea green crush mul chanderi party set, worn full length",
+     "frame": {
+      "videoId": "d7PxKADrXiw",
+      "timestamp": 9.2
+     }
+    },
+    {
+     "src": "/images/products/product-045-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Sea green crush mul chanderi party set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "d7PxKADrXiw",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-045-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Sea green crush mul chanderi party set, another view from the video",
+     "frame": {
+      "videoId": "d7PxKADrXiw",
+      "timestamp": 39.2
+     }
+    }
+   ],
+   "video": {
+    "id": "d7PxKADrXiw",
+    "url": "https://www.youtube.com/watch?v=d7PxKADrXiw",
+    "title": "Mulchanderi set @Ramanalayas #ramanalayas",
+    "uploadDate": "2026-05-12"
+   }
+  },
+  {
+   "id": "product-046",
+   "slug": "mustard-embroidered-pure-cotton-set",
+   "name": "Mustard embroidered pure cotton set",
+   "summary": "A fully embroidered pure cotton three-piece for summer, with a V-neck finished in tassels.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Mustard",
+    "Teal blue"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "Side-cut top",
+    "V-neck with attached embroidery and tassels; small frill",
+    "Same-colour bottom",
+    "Pure mul cotton dupatta with embroidered flowers"
+   ],
+   "price": 1590,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-05-06",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "qgZIWKIoojI",
+     "videoUrl": "https://www.youtube.com/watch?v=qgZIWKIoojI&t=40s",
+     "uploadDate": "2026-05-06",
+     "timestamp": 40,
+     "kind": "speech",
+     "amount": 1590,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "qgZIWKIoojI",
+     "videoUrl": "https://www.youtube.com/watch?v=qgZIWKIoojI&t=43s",
+     "uploadDate": "2026-05-06",
+     "timestamp": 43,
+     "kind": "on-screen",
+     "amount": 1590,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-046-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mustard embroidered pure cotton set, worn full length",
+     "frame": {
+      "videoId": "qgZIWKIoojI",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-046-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mustard embroidered pure cotton set, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "qgZIWKIoojI",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-046-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mustard embroidered pure cotton set, another view from the video",
+     "frame": {
+      "videoId": "qgZIWKIoojI",
+      "timestamp": 33.2
+     }
+    }
+   ],
+   "video": {
+    "id": "qgZIWKIoojI",
+    "url": "https://www.youtube.com/watch?v=qgZIWKIoojI",
+    "title": "Cotton 3pc set @ramanalayas #ramanalayas",
+    "uploadDate": "2026-05-06"
+   }
+  },
+  {
+   "id": "product-047",
+   "slug": "kalamkari-cotton-frock-with-elephant-print",
+   "name": "Kalamkari cotton frock with elephant print",
+   "summary": "Trending kalamkari frocks in pure cotton with full-length lining and lots of gathers, in several prints.",
+   "style": "Frock",
+   "occasions": [],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Cream with elephants",
+    "Green with elephants",
+    "Maroon with flowers and birds",
+    "Black",
+    "Multicolour floral"
+   ],
+   "sizes": "M to 4XL",
+   "details": [
+    "Full-length lining",
+    "Generous gathers",
+    "Several kalamkari prints, including elephants and birds"
+   ],
+   "price": 1450,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-04-27",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "5YYg0qK3Zcw",
+     "videoUrl": "https://www.youtube.com/watch?v=5YYg0qK3Zcw&t=51s",
+     "uploadDate": "2026-04-27",
+     "timestamp": 51,
+     "kind": "speech",
+     "amount": 1450,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-047-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Kalamkari cotton frock with elephant print, worn full length",
+     "frame": {
+      "videoId": "5YYg0qK3Zcw",
+      "timestamp": 6.2
+     }
+    },
+    {
+     "src": "/images/products/product-047-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Kalamkari cotton frock with elephant print, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "5YYg0qK3Zcw",
+      "timestamp": 24.2
+     }
+    },
+    {
+     "src": "/images/products/product-047-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Kalamkari cotton frock with elephant print, another view from the video",
+     "frame": {
+      "videoId": "5YYg0qK3Zcw",
+      "timestamp": 45.2
+     }
+    }
+   ],
+   "video": {
+    "id": "5YYg0qK3Zcw",
+    "url": "https://www.youtube.com/watch?v=5YYg0qK3Zcw",
+    "title": "Pure cotton kalakari frocks with lining @Ramanalayas",
+    "uploadDate": "2026-04-27"
+   }
+  },
+  {
+   "id": "product-048",
+   "slug": "tiered-long-cotton-frock",
+   "name": "Tiered long cotton frock",
+   "summary": "The store's first long-length pure cotton frock: step-by-step frills, full gathers and adjustable side ties.",
+   "style": "Frock",
+   "occasions": [
+    "Casual & outings"
+   ],
+   "fabric": "Pure cotton",
+   "colours": [
+    "Multicolour floral"
+   ],
+   "sizes": "38 to 46",
+   "details": [
+    "Long length, tiered frills",
+    "Full gathers",
+    "Side threads to adjust the fit",
+    "Suggested for summer and outings"
+   ],
+   "price": 1250,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-04-26",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "9egoj7-yzw0",
+     "videoUrl": "https://www.youtube.com/watch?v=9egoj7-yzw0&t=28s",
+     "uploadDate": "2026-04-26",
+     "timestamp": 28,
+     "kind": "on-screen",
+     "amount": 1250,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-048-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Tiered long cotton frock, worn full length",
+     "frame": {
+      "videoId": "9egoj7-yzw0",
+      "timestamp": 12.2
+     }
+    },
+    {
+     "src": "/images/products/product-048-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Tiered long cotton frock, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "9egoj7-yzw0",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-048-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Tiered long cotton frock, another view from the video",
+     "frame": {
+      "videoId": "9egoj7-yzw0",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "9egoj7-yzw0",
+    "url": "https://www.youtube.com/watch?v=9egoj7-yzw0",
+    "title": "Cotton frock @Ramanalayas",
+    "uploadDate": "2026-04-26"
+   }
+  },
+  {
+   "id": "product-049",
+   "slug": "black-premium-cotton-set-with-embroidered-yoke",
+   "name": "Black premium cotton set with embroidered yoke",
+   "summary": "Black premium cotton with full gathers, a Chinese collar, a fully embroidered yoke front and back, and puff sleeves.",
+   "style": "3-piece set",
+   "occasions": [
+    "Casual & outings"
+   ],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Black"
+   ],
+   "sizes": "M to 3XL",
+   "details": [
+    "Chinese collar; yoke fully embroidered front and back",
+    "Puff sleeves with embroidery",
+    "Same-colour bottom with border and pockets",
+    "Black dupatta with lace and tassels"
+   ],
+   "price": 2099,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [
+    {
+     "videoId": "2gbbjgold_E",
+     "videoUrl": "https://www.youtube.com/watch?v=2gbbjgold_E&t=228s",
+     "uploadDate": "2026-04-18",
+     "timestamp": 228,
+     "note": "Same black set shown in the 18 Apr 2026 collection video; price heard there as “209” (captions dropped a digit), consistent with ₹2,099. Sizes there: M to 3XL."
+    }
+   ],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-04-20",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "8lNc6wJ0UZU",
+     "videoUrl": "https://www.youtube.com/watch?v=8lNc6wJ0UZU&t=33s",
+     "uploadDate": "2026-04-20",
+     "timestamp": 33,
+     "kind": "speech",
+     "amount": 2099,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "2gbbjgold_E",
+     "videoUrl": "https://www.youtube.com/watch?v=2gbbjgold_E&t=228s",
+     "uploadDate": "2026-04-18",
+     "timestamp": 228,
+     "kind": "speech",
+     "amount": null,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-049-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Black premium cotton set with embroidered yoke, worn full length",
+     "frame": {
+      "videoId": "8lNc6wJ0UZU",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-049-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Black premium cotton set with embroidered yoke, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "8lNc6wJ0UZU",
+      "timestamp": 21.2
+     }
+    },
+    {
+     "src": "/images/products/product-049-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Black premium cotton set with embroidered yoke, another view from the video",
+     "frame": {
+      "videoId": "8lNc6wJ0UZU",
+      "timestamp": 15.2
+     }
+    }
+   ],
+   "video": {
+    "id": "8lNc6wJ0UZU",
+    "url": "https://www.youtube.com/watch?v=8lNc6wJ0UZU",
+    "title": "Premium cotton set @Ramanalayas #ramanalayas",
+    "uploadDate": "2026-04-20"
+   }
+  },
+  {
+   "id": "product-050",
+   "slug": "mustard-cotton-a-line-set-with-scallop-neck",
+   "name": "Mustard cotton A-line set with scallop neck",
+   "summary": "Premium pure cotton A-line with flowers and leaves embroidered across the daman, a scalloped neck and bead-worked frill.",
+   "style": "3-piece set",
+   "occasions": [],
+   "fabric": "Premium cotton",
+   "colours": [
+    "Mustard",
+    "Maroon",
+    "Mehndi green"
+   ],
+   "sizes": "M to XXL",
+   "details": [
+    "A-line with side cut",
+    "Full embroidery of flowers and leaves on the daman",
+    "Scalloped neck and sleeves; frill with bead work",
+    "Mul cotton dupatta with embroidered flowers"
+   ],
+   "price": 1450,
+   "currency": "INR",
+   "priceConfidence": "high",
+   "priceNote": null,
+   "duplicates": [
+    {
+     "videoId": "2gbbjgold_E",
+     "videoUrl": "https://www.youtube.com/watch?v=2gbbjgold_E&t=311s",
+     "uploadDate": "2026-04-18",
+     "timestamp": 311,
+     "note": "Same design (maroon, mehndi green, yellow) in the 18 Apr 2026 collection video, also ₹1,450 at 6:24."
+    }
+   ],
+   "availability": "unknown",
+   "approvalStatus": "pending",
+   "imageRights": "pending-owner-approval",
+   "lastSeenDate": "2026-04-20",
+   "featured": false,
+   "priceSources": [
+    {
+     "videoId": "ic8eHs50dyk",
+     "videoUrl": "https://www.youtube.com/watch?v=ic8eHs50dyk&t=32s",
+     "uploadDate": "2026-04-20",
+     "timestamp": 32,
+     "kind": "speech",
+     "amount": 1450,
+     "transcriptExcerpt": ""
+    },
+    {
+     "videoId": "2gbbjgold_E",
+     "videoUrl": "https://www.youtube.com/watch?v=2gbbjgold_E&t=311s",
+     "uploadDate": "2026-04-18",
+     "timestamp": 311,
+     "kind": "speech",
+     "amount": null,
+     "transcriptExcerpt": ""
+    }
+   ],
+   "images": [
+    {
+     "src": "/images/products/product-050-1.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mustard cotton A-line set with scallop neck, worn full length",
+     "frame": {
+      "videoId": "ic8eHs50dyk",
+      "timestamp": 3.2
+     }
+    },
+    {
+     "src": "/images/products/product-050-2.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mustard cotton A-line set with scallop neck, close-up of the fabric and detailing",
+     "frame": {
+      "videoId": "ic8eHs50dyk",
+      "timestamp": 15.2
+     }
+    },
+    {
+     "src": "/images/products/product-050-3.webp",
+     "width": 1080,
+     "height": 1620,
+     "alt": "Mustard cotton A-line set with scallop neck, another view from the video",
+     "frame": {
+      "videoId": "ic8eHs50dyk",
+      "timestamp": 27.2
+     }
+    }
+   ],
+   "video": {
+    "id": "ic8eHs50dyk",
+    "url": "https://www.youtube.com/watch?v=ic8eHs50dyk",
+    "title": "Pure cotton set @ramanalayas #trending",
+    "uploadDate": "2026-04-20"
+   }
+  }
+ ]
+}

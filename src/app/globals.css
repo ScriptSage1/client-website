@@ -1,0 +1,330 @@
+@import "tailwindcss";
+
+/* ── Ramanalayas design tokens ─────────────────────────────────────────────
+   Ivory ground, plum ink, sakura pinks and sage used sparingly.
+   Decorative-only colours (blush, dusty rose, sage) never carry text.
+   See docs/BRAND.md for the reasoning and contrast table. */
+
+@font-face {
+  /* ₹ only: Manrope's latin subset has no rupee sign. */
+  font-family: "Manrope Rupee";
+  src: url("../fonts/manrope-rupee-wght.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+20B9;
+}
+
+@theme {
+  /* Grounds */
+  --color-ivory: #f8f2ea;
+  --color-paper: #fffcf7;
+  --color-shell: #efe6dc;
+  --color-petal: #f4e4e1;
+  --color-blush: #ecc9cc;
+  /* Brand */
+  --color-wine: #5b1e2d;
+  --color-wine-deep: #3a121d;
+  --color-rose: #8e4152;
+  --color-rose-ink: #7a3445;
+  --color-dusty: #b9808b;
+  --color-champagne: #c9aa6e;
+  --color-champagne-soft: #e7d6b4;
+  --color-taupe: #a08b7e;
+  --color-sage: #8d9b86;
+  --color-sage-soft: #dde3d6;
+  --color-sage-ink: #4e5b49;
+  /* Text */
+  --color-ink: #2a1a20;
+  --color-ink-soft: #6c5a5e;
+  --color-line: #e2d4c8;
+
+  --font-display: var(--font-bodoni), "Didot", "Bodoni 72", Georgia, serif;
+  --font-sans: "Manrope Rupee", var(--font-manrope), ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+
+  /* Motion tokens (Emil Kowalski's curves) */
+  --ease-petal: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-soft: ease;
+
+  --radius-card: 2px;
+  --radius-arch: 999px 999px 0 0;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-optical-sizing: auto;
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  input,
+  textarea,
+  select {
+    caret-color: var(--color-wine);
+    accent-color: var(--color-wine);
+  }
+  a {
+    text-underline-offset: 0.2em;
+  }
+  ::selection {
+    background: var(--color-blush);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-rose);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  img {
+    -webkit-user-drag: none;
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 82rem;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 2.5rem);
+  }
+
+  /* The arch: the one bold shape, echoing temple and jharokha windows. */
+  .arch {
+    border-radius: var(--radius-arch);
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .btn {
+    display: inline-flex;
+    white-space: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3rem;
+    padding: 0.75rem 1.4rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.975rem;
+    letter-spacing: 0.005em;
+    transition:
+      background-color 200ms var(--ease-soft),
+      color 200ms var(--ease-soft),
+      border-color 200ms var(--ease-soft),
+      transform 160ms var(--ease-soft);
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  .btn:active {
+    transform: scale(0.975);
+  }
+  .btn-primary {
+    background: var(--color-wine);
+    color: var(--color-ivory);
+  }
+  .btn-primary:hover {
+    background: var(--color-wine-deep);
+  }
+  .btn-ghost {
+    border: 1px solid color-mix(in oklab, var(--color-ink) 22%, transparent);
+    color: var(--color-ink);
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-ink);
+    background: color-mix(in oklab, var(--color-petal) 60%, transparent);
+  }
+
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 320ms var(--ease-petal);
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.5rem;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-line);
+    background: color-mix(in oklab, white 55%, var(--color-ivory));
+    font-size: 0.925rem;
+    color: var(--color-ink);
+    white-space: nowrap;
+    transition:
+      background-color 180ms var(--ease-soft),
+      border-color 180ms var(--ease-soft),
+      color 180ms var(--ease-soft);
+  }
+  .chip[aria-pressed="true"],
+  .chip[data-active="true"] {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-ivory);
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .safe-bottom {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* Hero entrance in pure CSS: runs at first paint, never waits for JavaScript. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* A petal-pink curtain lifts off the arch. The photo underneath paints immediately,
+   so the reveal never delays Largest Contentful Paint. */
+@keyframes unveil {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(0);
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.8s var(--ease-out) both;
+  animation-delay: var(--d, 0s);
+}
+.unveil {
+  transform-origin: 50% 0%;
+  animation: unveil 1.1s var(--ease-in-out) both;
+  animation-delay: var(--d, 0.05s);
+}
+.settle {
+  animation: settle 1.6s var(--ease-out) backwards; /* release the transform afterwards so hover zoom works */
+}
+
+/* Petal drift: two or three petals, only in the hero, only when motion is welcome. */
+@keyframes petal-drift {
+  0% {
+    transform: translate3d(0, -10%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 40px), 115%, 0) rotate(var(--drift-r, 220deg));
+    opacity: 0;
+  }
+}
+.petal {
+  position: absolute;
+  top: 0;
+  will-change: transform, opacity;
+  animation: petal-drift var(--dur, 16s) linear var(--delay, 0s) infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+.branch-sway {
+  transform-origin: 0% 0%;
+  animation: sway 9s ease-in-out infinite;
+}
+
+/* Shared-element morph between a product card and its detail page. */
+::view-transition-group(.morph) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--ease-petal);
+}
+::view-transition-image-pair(.morph) {
+  animation-name: via-blur;
+}
+@keyframes via-blur {
+  30% {
+    filter: blur(2px);
+  }
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 260ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .petal,
+  .branch-sway,
+  .rise,
+  .settle {
+    animation: none !important;
+  }
+  .unveil {
+    display: none;
+  }
+  .petal {
+    display: none;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
